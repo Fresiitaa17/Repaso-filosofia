@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conceptos PAU · Filosofía</title>
+<meta name="description" content="Repaso de las escuelas filosóficas para la PAU: relacionar, comparar en dos columnas, teoría de cada escuela y repasos finales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Atkinson+Hyperlegible:wght@400;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5ff,#101326);--card:light-dark(#fff,#1a1e38);--ink:light-dark(#1d2042,#eef0ff);--mut:light-dark(#646a92,#a8adcf);--pri:#4f5bff;--pri-d:#3640c9;--sun:#ffc233;--sun-d:#d99a00;--ok:#1fbf72;--ok-d:#13955a;--ko:#ff4d6d;--ko-d:#d22c4c;--okb:light-dark(#e6fbf1,#12301f);--kob:light-dark(#ffecef,#3b1720);--ln:light-dark(#e2e5f6,#2b3058);--soft:light-dark(#eceeff,#232853)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16.5px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-weight:900;line-height:1.1;margin:0}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+button{font:inherit;font-weight:800;cursor:pointer;min-height:46px;border-radius:14px;border:2px solid var(--ln);border-bottom-width:4px;background:var(--card);color:var(--ink);padding:8px 18px;transition:transform .08s}
+button:active{transform:translateY(2px);border-bottom-width:2px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.pri{background:var(--pri);border-color:var(--pri-d);color:#fff}
+.sunb{background:var(--sun);border-color:var(--sun-d);color:#2a1d00}
+.nota{color:var(--mut);font-size:14.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:relative;overflow:hidden;background:var(--pri);color:#fff;padding:34px 0 28px}
+header .blob{position:absolute;border-radius:50%;opacity:.9}
+header h1{font-size:clamp(34px,7vw,56px);letter-spacing:-.5px;position:relative}
+header p{margin:6px 0 0;font-weight:700;opacity:.95;position:relative}
+.who{position:relative;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.who input[type=text],.who input[type=password]{font:inherit;font-size:16px;padding:10px 14px;border-radius:14px;border:0;min-height:46px;flex:1 1 170px;max-width:280px;background:#fff;color:#1d2042}
+.who .keep{display:inline-flex;gap:8px;align-items:center;font-size:15px;cursor:pointer;white-space:nowrap;font-weight:700}
+.who .keep input{width:18px;height:18px;margin:0;accent-color:var(--sun)}
+.who .chipu{background:rgba(255,255,255,.18);padding:8px 14px;border-radius:999px;font-weight:800}
+.quick{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
+</style>
+<header><div class="w">
+<span class="blob" style="width:220px;height:220px;background:#ffc233;right:-60px;top:-70px"></span>
+<span class="blob" style="width:120px;height:120px;background:#ff6b8b;right:120px;top:70px"></span>
+<span class="blob" style="width:70px;height:70px;background:#2ed3a5;right:40px;bottom:-20px"></span>
+<a href="./" style="position:relative;color:#fff;font-weight:800;text-decoration:none;font-size:15px">← Repaso de Filosofía 2º Bach</a>
+<h1>Conceptos PAU</h1>
+<p>Historia de la Filosofía · 9 escuelas de la 1ª y 2ª evaluación <span style="opacity:.6">· v5</span></p>
+<div class="who" id="who"></div>
+</div></header>
+
+<style>
+.view{display:none;padding-bottom:60px}
+.block{margin:30px 0 6px}
+.bh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.num{background:var(--c,#4f5bff);color:#fff;font-weight:900;border-radius:12px;padding:4px 12px;font-size:14px}
+.bh h2{font-size:clamp(24px,4vw,30px)}
+.bsub{margin:6px 0 12px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.card{background:var(--card);border:2px solid var(--ln);border-bottom-width:5px;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card .ic{width:44px;height:44px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.card h3{font-size:20px}
+.card p{margin:0;color:var(--mut);font-size:14.5px}
+.vers{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.vers button{flex:1 1 70px;min-height:42px;padding:4px 8px;font-size:15px;background:var(--c);border-color:color-mix(in srgb,var(--c) 70%,#000);color:#fff}
+.vers button small{display:block;font-weight:700;font-size:11.5px;opacity:.9}
+.evtag{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;background:var(--soft);color:var(--mut)}
+.hero{background:var(--c);color:#fff;border-color:color-mix(in srgb,var(--c) 70%,#000)}
+.hero p{color:#fff;opacity:.92}
+.hero .go{align-self:flex-start;background:#fff;color:#1d2042;border-color:rgba(0,0,0,.2)}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 12px}
+</style>
+<main class="w view" id="home" style="display:block">
+<div class="quick"><button class="sunb" id="openap">Esquemas de cada escuela</button><button class="pri" id="openstats">Mi estadística y podio</button></div>
+<p class="nota">Las preguntas salen todas seguidas: ve bajando y contesta. Al final, pulsa «Corregir».</p>
+
+<section class="block"><div class="bh"><span class="num" style="--c:#4f5bff">Ejercicio 1</span><h2>Relacionar con las escuelas</h2></div>
+<p class="bsub">Frases, conceptos y autores: ¿de qué escuela son? Escuelas de la 1ª y de la 2ª evaluación.</p>
+<div class="grid" id="g1"></div></section>
+
+<section class="block"><div class="bh"><span class="num" style="--c:#ff4d6d">Ejercicio 2</span><h2>Dividir en 2 columnas</h2></div>
+<p class="bsub">10 conceptos de 2 escuelas: sepáralos en 5 y 5 y escribe el nombre de cada escuela.</p>
+<div class="grid" id="g2"></div></section>
+
+<section class="block"><div class="bh"><span class="num" style="--c:#1fbf72">Refuerzo</span><h2>¿Te sabes la teoría de cada escuela?</h2></div>
+<p class="bsub">Tests de 10 preguntas por escuela para reforzar la teoría. La versión 3 cambia cada vez.</p>
+<div class="legend"><span class="evtag">1ª evaluación: Sofística · Epicureísmo · Estoicismo · Escolástica</span><span class="evtag">2ª evaluación: Racionalismo · Empirismo · Materialismo · Idealismo · Marxismo</span></div>
+<div class="grid" id="g3"></div></section>
+
+<section class="block"><div class="bh"><span class="num" style="--c:#ffb000">Final</span><h2>Repasos finales</h2></div>
+<p class="bsub">De todo un poco: 1ª y 2ª evaluación.</p>
+<div class="grid" id="g4"></div></section>
+
+<section class="block"><div class="bh"><h2>Tus intentos anteriores</h2></div><div id="hist" class="nota" style="margin-top:8px">Entra con tu usuario para ver tu historial.</div></section>
+</main>
+
+<style>
+.top{position:sticky;top:0;z-index:3;background:var(--bg);padding:12px 0 10px;border-bottom:2px solid var(--ln);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.top h2{font-size:24px}
+.prog{flex-basis:100%;height:12px;border-radius:999px;background:var(--ln);overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--ok);border-radius:999px;transition:width .2s}
+.q{background:var(--card);border:2px solid var(--ln);border-bottom-width:5px;border-radius:20px;padding:18px;margin:16px 0}
+.q .n{display:inline-block;font-size:13px;font-weight:900;color:#fff;background:var(--pri);border-radius:999px;padding:2px 10px}
+.q p{margin:10px 0 12px;font-size:18px;font-weight:800;white-space:pre-line}
+.ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.op{display:flex;gap:12px;align-items:center;padding:10px 12px;border:2px solid var(--ln);border-bottom-width:4px;border-radius:14px;cursor:pointer;background:var(--card)}
+.op input{position:absolute;opacity:0;pointer-events:none}
+.op .l{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:900}
+.op:has(input:checked){border-color:var(--pri);background:var(--soft)}
+.op:has(input:focus-visible){outline:3px solid var(--sun)}
+</style>
+<main class="w view" id="quiz"></main>
+
+<style>
+.score{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:14px 0 18px}
+.ring{width:120px;height:120px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--ln) 0)}
+.ring div{width:92px;height:92px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:900;font-size:26px}
+.tabs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.r{border-radius:18px;padding:14px 16px;margin:10px 0;border:2px solid;border-bottom-width:4px}
+.r.ko{background:var(--kob);border-color:var(--ko)}.r.ok{background:var(--okb);border-color:var(--ok)}
+.r p{margin:0 0 6px;font-weight:800;white-space:pre-line}
+.r .a{font-size:15px;margin:2px 0}
+.r .why{font-size:15px;margin-top:8px;padding-top:8px;border-top:2px dashed color-mix(in srgb,currentColor 25%,transparent)}
+.ext{margin-top:10px}.ext summary{cursor:pointer;font-weight:900;color:var(--pri);min-height:32px}.ext p{margin:6px 0;font-weight:500;font-size:15px}
+.cita{margin-top:8px;padding:10px 12px;border-left:5px solid var(--sun);background:var(--card);border-radius:10px;font-size:15px}.cita p{font-style:italic}
+.gw{text-decoration:underline dotted;text-underline-offset:3px}.gw sup{color:var(--ko);font-weight:900}
+.glos{margin-top:10px;padding:10px 12px;background:light-dark(#fff7dc,#2c2610);border-radius:10px;font-size:14.5px}.glos p{margin:4px 0;font-size:14.5px}
+#hist table,.rk{width:100%;border-collapse:collapse;font-size:15px;margin-top:10px}
+#hist td,#hist th,.rk td,.rk th{padding:8px;border-bottom:2px solid var(--ln);text-align:left}
+</style>
+<main class="w view" id="res"></main>
+
+<style>
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:14px 0}
+.col{background:var(--card);border:2px solid var(--ln);border-bottom-width:5px;border-radius:18px;padding:12px}
+.col b.h{display:inline-block;color:#fff;border-radius:10px;padding:2px 10px;margin-bottom:8px}
+.col select{width:100%;font:inherit;font-size:16px;font-weight:700;padding:8px;border-radius:12px;border:2px solid var(--ln);background:var(--card);color:var(--ink);min-height:46px}
+.colist{min-height:60px;margin-top:10px;font-size:15px}.colist div{padding:5px 0;border-bottom:2px dashed var(--ln)}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:10px;margin-top:12px}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--card);border:2px solid var(--ln);border-bottom-width:4px;border-radius:14px;padding:8px 10px;font-weight:700}
+.chip .b{display:flex;gap:6px;flex:none}.chip .b button{min-height:40px;padding:2px 14px}
+.chip .b button[data-k="0"][aria-pressed=true]{background:var(--pri);border-color:var(--pri-d);color:#fff}
+.chip .b button[data-k="1"][aria-pressed=true]{background:var(--ko);border-color:var(--ko-d);color:#fff}
+.chip.good{border-color:var(--ok);background:var(--okb)}.chip.bad{border-color:var(--ko);background:var(--kob)}
+.msg{padding:12px 14px;border-radius:14px;background:light-dark(#fff7dc,#2c2610);margin:10px 0;font-size:15px}
+@media(max-width:600px){.cmp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="w view" id="cmpv"></main>
+
+<style>
+.mtabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.mtabs button{min-height:40px;padding:4px 12px;font-size:15px}
+.mtabs button[aria-pressed=true]{background:var(--c);border-color:color-mix(in srgb,var(--c) 70%,#000);color:#fff}
+.mm{display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);gap:14px;align-items:center;padding:16px;border-radius:22px;background-color:var(--card);background-image:radial-gradient(var(--ln) 1.2px,transparent 1.2px);background-size:18px 18px;border:2px solid var(--ln)}
+.mcol{display:flex;flex-direction:column;gap:14px}
+.mc{position:relative;border:2.5px solid #26284a;border-radius:10px;padding:12px 14px 12px 46px;color:#1d2042;box-shadow:5px 5px 0 rgba(0,0,0,.12);font-size:14.5px;line-height:1.45}
+.mc .k{position:absolute;left:10px;top:10px;width:27px;height:27px;border-radius:50%;border:2.5px solid #26284a;display:grid;place-items:center;font-weight:900;font-size:13px;background:#fff}
+.mc h4{font-size:15.5px;margin-bottom:4px}
+.mcen{text-align:center}
+.mcen .big{display:inline-block;background:var(--c);color:#fff;border-radius:16px;padding:6px 14px;font-weight:900;font-size:14px}
+.mcen h3{font-size:30px;margin:10px 0 6px}
+.mcen p{margin:0;color:var(--mut);font-size:14px}
+@media(max-width:820px){.mm{grid-template-columns:minmax(0,1fr)}.mcen{order:-1}}
+</style>
+<main class="w view" id="apv"></main>
+
+<style>
+.sg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:820px){.sg{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border:2px solid var(--ln);border-bottom-width:5px;border-radius:20px;padding:16px}
+.box h3{font-size:22px;margin-bottom:10px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-bottom:12px}
+.kp div{border-radius:14px;padding:10px;background:var(--soft)}.kp b{display:block;font-weight:900;font-size:28px;line-height:1.1}.kp span{font-size:13px;color:var(--mut);font-weight:700}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 120px 46px;gap:8px;align-items:center;font-size:14.5px;margin:7px 0;font-weight:700}
+.bar i{display:block;height:14px;border-radius:999px;background:var(--ln);overflow:hidden}.bar i em{display:block;height:100%;border-radius:999px;background:var(--c)}
+.podio{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:10px 0 16px}
+.podio div{flex:1;text-align:center;border-radius:14px 14px 0 0;color:#1d1b16;padding:8px 4px;font-weight:900;font-size:14px;word-break:break-word}
+.podio .p1{background:#ffc233;height:150px}.podio .p2{background:#cfd6e6;height:115px}.podio .p3{background:#ff9f6b;height:92px}
+.podio small{display:block;font-weight:700}.podio .pos{font-size:28px}
+.rk tr.me{background:var(--soft);font-weight:900}
+.topf li{margin:4px 0;font-size:14.5px}
+</style>
+<main class="w view" id="stats"></main>
+
+
+<style>
+body{font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-weight:400}
+h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;font-weight:800}
+header h1,.num{font-family:Nunito,sans-serif;font-weight:900}
+button{font-weight:700;border-width:2px;border-bottom-width:2px;border-color:var(--ink)}
+button:active{transform:none;border-bottom-width:2px}
+.pri{border-color:var(--pri)}.sunb{border-color:var(--sun)}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+.t{background:var(--card);border:2px solid var(--ln);border-top:6px solid var(--c);border-radius:16px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:110px;color:var(--ink)}
+.t:hover{border-color:var(--c)}
+.t h3{font-size:22px}
+.t b{font-size:15px}
+.t.full{background:var(--c);border-color:var(--c);color:#fff;cursor:pointer}
+.t.full h3,.t.full span{color:#fff}.t.full span{font-weight:400;font-size:14.5px;opacity:.95}
+.vers{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.vers button{flex:1 1 0;min-height:40px;padding:6px 4px;font-size:13.5px;white-space:nowrap;background:var(--card);color:var(--ink);border-color:var(--ink)}
+.vers button:hover{background:var(--c);border-color:var(--c);color:#fff}
+.q,.col,.box,.op,.chip,.r,.mm{border-bottom-width:2px}
+.q .n{background:none;color:var(--pri);padding:0}
+</style>
+<script>
+{
+const SUPABASE_URL="https://pmitqlhuknipnrewjgje.supabase.co";
+const SUPABASE_KEY="sb_publishable_rHJpDYE4e5Jor1rAu-UZfQ_3fDo4dco";
+let sb=null;try{sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true}})}catch(e){}
+const SCH=[
+{n:"Sofística",ev:1,
+au:["Gorgias","Protágoras"],
+con:["Relativismo","Retórica","Persuasión","Arete (Excelencia)","Gorgias","Convencionalismo","Erística","Devenir","Educación","Logos"],
+kx:["logos","kairos"],
+res:["Movimiento cultural de <b>Atenas</b> en el <b>siglo V a.C.</b>","Con la <b>democratización</b> de Atenas (s. VI-V a.C., culmina con <b>Pericles</b>), la palabra (<b>logos</b>) se vuelve clave en política.","Los sofistas enseñan a <b>hablar en público</b> a los hijos de los <b>nuevos ricos</b>, que quieren ser la nueva clase dirigente.","Objetivo: <b>convencer</b> al público y saber defender <b>una postura y la contraria</b>.","Autores: <b>Gorgias</b> y <b>Protágoras</b> («el hombre es medida de todas las cosas…») → bases del <b>relativismo</b>.","La verdad depende de los <b>intereses o características del sujeto</b> y de las <b>circunstancias</b>, de la ocasión (<b>kairos</b>).","Simpatizó con la <b>democracia</b> y fue <b>duramente atacada por Sócrates y Platón</b>."],
+q:[
+["m","¿Dónde y cuándo se desarrolla la sofística?",["En Atenas, en el siglo V a.C.","En Atenas, en el siglo IV a.C.","En Roma, en el siglo V a.C.","En Esparta, en el siglo V a.C."],0,"Es un movimiento cultural de la Atenas del siglo V a.C."],
+["m","¿Por qué la palabra (logos) adquiere tanta importancia política en Atenas?",["Por la democratización de Atenas en los siglos VI-V a.C.","Por las guerras con Persia","Por la llegada de Platón","Por la expansión del cristianismo"],0,"El proceso de democratización, que culmina con las reformas de Pericles, hace que hablar en público sea clave."],
+["m","¿A quién enseñaban los sofistas?",["A los hijos de los nuevos ricos, que aspiraban a ser la nueva clase dirigente","A los esclavos","A los sacerdotes","A los campesinos"],0,"Enseñaban a hablar en público a los hijos de los nuevos ricos."],
+["v","El objetivo del sofista era que su discípulo supiera defender una postura y también la contraria.",0,true,"Enseñaban a convencer al auditorio defendiendo una postura y la contraria."],
+["m","«El hombre es medida de todas las cosas» es una frase de...",["Gorgias","Protágoras","Sócrates","Pericles"],1,"Es de Protágoras."],
+["m","La frase de Protágoras pone las bases del...",["relativismo","dogmatismo","idealismo","determinismo"],0,"Del relativismo: la verdad depende del sujeto y de las circunstancias."],
+["m","Para los sofistas, la verdad depende de...",["los intereses o características del sujeto y de la ocasión (kairos)","la voluntad de Dios","las ideas innatas","la razón universal (logos)"],0,"Depende del sujeto y de las circunstancias, de la ocasión (kairos)."],
+["v","La sofística fue defendida por Sócrates y Platón.",0,false,"Al contrario: fue duramente atacada por Sócrates y Platón."],
+["v","La sofística sintonizó con las posiciones democráticas.",0,true,"Lo dicen los apuntes."],
+["m","¿Qué significa «kairos» en la sofística?",["La ocasión, el momento y las circunstancias","La excelencia","La palabra","El destino"],0,"Kairos es la ocasión: la verdad depende también de las circunstancias."]
+]},
+{n:"Epicureísmo",ev:1,
+au:["Epicuro","Lucrecio"],
+con:["Ataraxia (Imperturbabilidad)","Aponía (Ausencia de dolor)","Placer (Hedonismo moderado)","Tetrafármaco","Lucrecio","Vacío","Amistad","Autarquía (Autosuficiencia)","Ausencia de temor (a los dioses, a la muerte)","Eudaimonía (Felicidad)"],
+kx:["atomos","clinamen","democrito","materia","materialismo"],
+res:["Nace en el <b>siglo IV a.C. en Grecia</b> con <b>Epicuro</b>; lo desarrolla después el romano <b>Lucrecio</b>.","<b>Física:</b> la naturaleza está hecha de <b>átomos</b> que se mueven <b>al azar</b> por una pequeña desviación al caer (<b>clinamen</b>). Por eso se opone al atomismo <b>determinista de Demócrito</b>.","<b>Ética:</b> busca el <b>placer</b>, pero un placer sin consecuencias negativas, para llegar a la <b>ataraxia</b> (sin dolor ni perturbación). Para eso usa el <b>cálculo de placeres</b>.","<b>Tetrafármaco</b> (cuádruple remedio): 1) sin temor a los dioses ni al más allá; 2) sin miedo a la muerte; 3) solo placeres necesarios (el placer bien entendido es fácil de conseguir); 4) superar el miedo al destino y al dolor, que dura poco.","Una de las primeras filosofías que intenta <b>liberar al ser humano de la religión</b> y dice que <b>no existe un alma inmaterial</b>."],
+q:[
+["m","¿Quién funda el epicureísmo y quién lo desarrolla después en Roma?",["Epicuro / Lucrecio","Zenón de Citio / Séneca","Demócrito / Lucrecio","Epicuro / Cicerón"],0,"Lo funda Epicuro y lo desarrolla el romano Lucrecio."],
+["m","¿Cuándo y dónde nace el epicureísmo?",["En el siglo IV a.C., en Grecia","En el siglo V a.C., en Atenas, con la democracia","En el siglo III d.C., en Roma","En la Edad Media"],0,"Nace en el siglo IV a.C. en Grecia."],
+["m","Para el epicureísmo, los átomos se mueven...",["de manera aleatoria, por una inclinación al caer (clinamen)","de forma totalmente determinista","según el logos","no existen átomos"],0,"Se mueven al azar por el clinamen."],
+["v","El epicureísmo defiende el mismo atomismo determinista que Demócrito.",0,false,"Se opone a él: sus átomos se mueven al azar (clinamen)."],
+["m","¿Para qué aplica Epicuro el «cálculo de placeres»?",["Para buscar un placer sin consecuencias negativas y alcanzar la ataraxia","Para conseguir el máximo placer a cualquier precio","Para aceptar el destino","Para demostrar la existencia de Dios"],0,"Busca placeres que no traigan después dolor, para alcanzar la ataraxia."],
+["m","¿Cómo se llama el «cuádruple remedio» epicúreo?",["Tetrafármaco","Apatheia","Prohairesis","Clinamen"],0,"Tetrafármaco (tetrafarmakon)."],
+["m","¿Cuál NO forma parte del tetrafármaco?",["Liberarse del temor a los dioses y al más allá","Liberarse del miedo a la muerte","Buscar solo placeres necesarios","Aceptar el destino porque todo es racional y justo"],3,"Aceptar el destino porque todo es racional es estoico, no epicúreo."],
+["v","Según el epicureísmo, el placer, bien entendido, es fácil de alcanzar.",0,true,"Es el tercer remedio del tetrafármaco."],
+["v","El epicureísmo defiende la existencia de un alma inmaterial.",0,false,"Entiende que no existe un alma inmaterial."],
+["m","En el epicureísmo, la «ausencia de dolor» se llama...",["Aponía","Apatheia","Arete","Autarquía"],0,"Aponía = ausencia de dolor."]
+]},
+{n:"Estoicismo",ev:1,
+au:["Zenón de Citio","Cicerón","Séneca","Marco Aurelio"],
+con:["Logos (Razón universal)","Apatheia (Ausencia de pasiones)","Ataraxia (Imperturbabilidad)","Virtud","Prohairesis (Voluntad o elección moral)","Autarquía (Autosuficiencia)","Zenón de Citio","Destino (Determinismo)","Conformidad con la naturaleza","Sabiduría"],
+kx:["impresiones","empirista","stoa","fuego","pneuma"],
+res:["Corriente del <b>período helenístico</b>. Su nombre viene del <b>pórtico (stoá)</b> donde su fundador, <b>Zenón de Citio</b> (333-263 a.C.), tenía la escuela.","Autores romanos: <b>Cicerón, Séneca y Marco Aurelio</b>.","Dividen la filosofía como un <b>huevo</b>: <b>lógica = cáscara</b>, <b>física = clara</b>, <b>ética = yema</b>.","<b>Lógica:</b> el conocimiento es <b>empirista</b>: nace de las <b>impresiones de los sentidos</b>.","<b>Física:</b> todo es cuerpo (<b>corporeísmo</b>). Cada cuerpo tiene un principio <b>pasivo, la materia (hýle)</b>, y otro <b>activo: razón (logos), fuego (pyr) o espíritu (pneûma)</b>.","<b>Ética:</b> basada en el <b>determinismo cósmico</b>. Como todo depende del logos, todo es racional y justo: el sabio <b>acepta el destino</b>.","Máxima: <b>«vive de acuerdo con la naturaleza»</b>. Aceptar el destino da tranquilidad e <b>imperturbabilidad (apátheia)</b>."],
+q:[
+["m","¿Quién fundó el estoicismo?",["Zenón de Citio","Epicuro","Séneca","Gorgias"],0,"Zenón de Citio (333-263 a.C.)."],
+["m","¿De dónde viene el nombre «estoicismo»?",["Del pórtico (stoá) donde estaba la escuela","Del nombre de su fundador","De una palabra griega que significa «placer»","De un templo de Roma"],0,"Del pórtico o stoá donde Zenón situó la escuela."],
+["m","¿Qué autores estoicos son de época romana?",["Cicerón, Séneca y Marco Aurelio","Epicuro y Lucrecio","Gorgias y Protágoras","Agustín y Anselmo"],0,"Cicerón, Séneca y Marco Aurelio."],
+["m","En la comparación estoica con un huevo, la ética es...",["la yema","la cáscara","la clara","el huevo entero"],0,"Lógica = cáscara, física = clara, ética = yema."],
+["m","¿Cómo es la teoría del conocimiento (lógica) estoica?",["Empirista: el conocimiento nace de las impresiones de los sentidos","Racionalista: nacemos con ideas innatas","Relativista","Escéptica: no se puede conocer nada"],0,"Es empirista: parte de las impresiones de los sentidos."],
+["m","Según la física estoica, todo cuerpo está hecho de...",["un principio pasivo (materia, hýle) y uno activo (logos, fuego o pneûma)","átomos y vacío","acto y potencia","res cogitans y res extensa"],0,"Materia pasiva y un principio activo: logos, fuego (pyr) o espíritu (pneûma)."],
+["v","La ética estoica se funda en un determinismo cósmico.",0,true,"Todo está sometido a la necesidad del logos."],
+["m","¿Cuál es la máxima que resume la moral estoica?",["«Vive de acuerdo con la naturaleza»","«Pienso, luego existo»","«El hombre es medida de todas las cosas»","«Busca solo los placeres necesarios»"],0,"«Vive de acuerdo con la naturaleza»."],
+["m","Aceptar el destino conduce, según los estoicos, a...",["la tranquilidad y la imperturbabilidad (apátheia)","el placer","el relativismo","la lucha de clases"],0,"A la tranquilidad del ánimo y la apátheia."],
+["v","Para los estoicos, como todo está sometido al logos, todo es racional y justo.",0,true,"Por eso el sabio acepta el destino."]
+]},
+{n:"Escolástica",ev:1,
+au:["Agustín de Hipona","Anselmo de Canterbury","Tomás de Aquino","Averroes"],
+con:["Fe y razón","Teología natural","Agustín de Hipona","Universales","Sustancia y accidentes","Causa primera","Analogía del ser","Acto y potencia","Tomás de Aquino","Conocimiento a posteriori y a priori"],
+kx:["dios","teologia","medieval"],
+res:["Escuela <b>medieval</b> que intenta <b>conciliar la filosofía griega</b> con la <b>teología</b> de las tres grandes religiones monoteístas: <b>cristianismo, judaísmo e islam</b>.","<b>Hasta el siglo XI</b>: más influencia de <b>Platón</b> → <b>Agustín de Hipona</b> y <b>Anselmo de Canterbury</b>.","<b>Siglos XIII-XIV</b>: al traducirse <b>Aristóteles</b> (el Estagirita), domina su influencia → <b>Tomás de Aquino</b> y <b>Averroes</b>.","Temas: la <b>polémica de los universales</b> (realismo / nominalismo), la relación <b>razón y fe</b> y las <b>demostraciones de la existencia de Dios</b>.","Pruebas de Dios: el <b>Argumento Ontológico</b> de Anselmo (de raíz <b>platónica</b>) y las <b>Cinco Vías</b> de Tomás de Aquino (de raíz <b>aristotélica</b>)."],
+q:[
+["m","¿Qué intenta conciliar la escolástica?",["La filosofía griega con la teología del cristianismo, el judaísmo y el islam","La ciencia con el arte","La materia con el espíritu","La razón con la experiencia sensible"],0,"La tradición filosófica griega con la teología de las tres grandes monoteístas."],
+["m","Hasta el siglo XI, la escolástica tiene más influencia...",["platónica","aristotélica","epicúrea","estoica"],0,"Platónica (Agustín, Anselmo)."],
+["m","A partir del siglo XIII, ¿quién influye más y por qué?",["Aristóteles, por la traducción de sus obras","Platón, por la traducción de sus obras","Demócrito, por el atomismo","Zenón, por el estoicismo"],0,"La traducción de Aristóteles (el Estagirita) hace que domine su influencia."],
+["m","¿Qué autores escolásticos son de influencia platónica?",["Agustín de Hipona y Anselmo de Canterbury","Tomás de Aquino y Averroes","Descartes y Spinoza","Cicerón y Séneca"],0,"Agustín de Hipona y Anselmo de Canterbury."],
+["m","¿Qué autores escolásticos son de influencia aristotélica?",["Tomás de Aquino y Averroes","Agustín de Hipona y Anselmo de Canterbury","Locke y Hume","Kant y Hegel"],0,"Tomás de Aquino y Averroes."],
+["m","¿Cuál NO es un tema fundamental de la escolástica?",["La polémica de los universales","La relación entre razón y fe","Las demostraciones de la existencia de Dios","La lucha de clases"],3,"La lucha de clases es del marxismo."],
+["m","La polémica de los universales enfrenta a...",["realismo y nominalismo","racionalismo y empirismo","idealismo y materialismo","epicúreos y estoicos"],0,"Realismo frente a nominalismo."],
+["m","¿De quién es el Argumento Ontológico?",["Anselmo de Canterbury","Tomás de Aquino","Agustín de Hipona","Averroes"],0,"De Anselmo de Canterbury."],
+["v","Las Cinco Vías de Tomás de Aquino son de influencia platónica.",0,false,"Son de influencia aristotélica."],
+["v","El Argumento Ontológico de Anselmo es de filiación platónica.",0,true,"Lo dicen los apuntes."]
+]},
+{n:"Racionalismo",ev:2,
+au:["Descartes","Spinoza","Leibniz"],
+con:["Razón (como fuente principal del conocimiento)","Ideas innatas","Método cartesiano","Verdad necesaria","Spinoza","Sustancia pensante (Res cogitans)","Sustancia extensa (Res extensa)","Dios como garante del conocimiento","Dualismo mente-cuerpo","A priori (conocimiento independiente de la experiencia)"],
+kx:["platon","cogito","introspeccion","descartes"],
+res:["Se desarrolla sobre todo en los <b>siglos XVII y XVIII</b>. Autores: <b>Descartes, Spinoza y Leibniz</b>. Como actitud se remonta a <b>Platón</b> y a la <b>mayéutica de Sócrates</b>.","Al contrario que el <b>empirismo</b> (su rival), dice que el instrumento principal para conocer es la <b>razón</b>, y <b>desconfía de los sentidos</b> porque pueden engañar.","Defiende el conocimiento <b>a priori</b> (sin experiencia) y las <b>ideas innatas</b>, que tenemos desde que nacemos. Por eso su método es la <b>introspección</b> (mirar hacia dentro).","<b>Descartes</b>, con su <b>duda metódica universal</b>, busca una verdad innegable para construir toda la filosofía.","En el <b>Discurso del método</b>, esa verdad es que <b>existo como sustancia pensante</b>: <b>«cogito ergo sum»</b>, pienso, luego existo."],
+q:[
+["m","¿En qué siglos se desarrolla especialmente el racionalismo?",["XVII y XVIII","XVI-XVIII, en las Islas Británicas","XVIII-XIX, en Alemania","XIX"],0,"Siglos XVII y XVIII."],
+["m","¿Quiénes son sus máximos representantes?",["Descartes, Spinoza y Leibniz","Bacon, Locke y Hume","Kant, Fichte y Hegel","Marx y Engels"],0,"Descartes, Spinoza y Leibniz."],
+["m","Como actitud epistemológica, el racionalismo se remonta a...",["Platón y la mayéutica socrática","Aristóteles y la empeiría","Demócrito y Leucipo","Epicuro"],0,"A Platón y la mayéutica de Sócrates."],
+["m","Para el racionalismo, el instrumento fundamental para conocer es...",["la razón","los sentidos","la fe","la experiencia"],0,"La razón."],
+["v","El racionalismo confía plenamente en el conocimiento que llega por los sentidos.",0,false,"Desconfía de él porque puede resultar engañoso."],
+["m","Conocimiento «a priori» significa...",["sin experiencia sensible","después de la experiencia","revelado por Dios","basado en la autoridad"],0,"A priori = independiente de la experiencia."],
+["m","¿Cómo se llaman las ideas que el sujeto tiene desde que nace?",["Ideas innatas","Impresiones","Ideas simples","Universales"],0,"Ideas innatas."],
+["m","¿Qué método de conocimiento defiende el racionalismo?",["La introspección","La inducción","La experimentación","La dialéctica"],0,"La introspección, mirar hacia el propio interior."],
+["m","¿Cuál es la verdad innegable que encuentra Descartes?",["Su propia existencia como sustancia pensante: «cogito ergo sum»","Que todo es materia","Que todo es relativo","Que la mente nace en blanco"],0,"Pienso, luego existo: existo como sustancia pensante."],
+["m","¿En qué obra establece Descartes esa verdad?",["Discurso del método","Novum organum","Crítica de la razón pura","El capital"],0,"En el Discurso del método."]
+]},
+{n:"Empirismo",ev:2,
+au:["Bacon","Berkeley","Locke","Hume"],
+con:["Experiencia sensorial (como fuente del conocimiento)","Tabula rasa","Inducción","Percepción","Ideas simples y complejas","Evidencia empírica","Causalidad","Locke (Empirismo moderado)","Hume (Empirismo radical)","Conocimiento a posteriori"],
+kx:["impresiones","sentidos","aristoteles","empeiria"],
+res:["Máximo desarrollo en los <b>siglos XVI-XVIII</b> en las <b>Islas Británicas</b>: <b>Bacon, Berkeley, Locke y Hume</b>.","Todo conocimiento viene de los <b>sentidos</b>: <b>sin experiencia sensible no hay conocimiento</b>. Es lo contrario del racionalismo.","El ser humano <b>nace sin ningún conocimiento</b> (contra las ideas innatas); la experiencia le va dando conocimiento.","El racionalismo es <b>a priori</b>; el empirismo, <b>a posteriori</b>.","<b>Hume</b>: primero tenemos <b>impresiones</b> (por los sentidos) y luego <b>ideas</b>, que son <b>copias más débiles</b> de esas impresiones.","Origen: <b>Aristóteles</b>, que usa la palabra griega <b>«empeiría»</b> para el conocimiento que viene de la experiencia."],
+q:[
+["m","¿Dónde y cuándo se desarrolla sobre todo el empirismo?",["En las Islas Británicas, siglos XVI-XVIII","En Alemania, siglos XVIII-XIX","En Francia, siglo XVII","En Atenas, siglo V a.C."],0,"En las Islas Británicas, entre los siglos XVI y XVIII."],
+["m","¿Qué autores son empiristas?",["Bacon, Berkeley, Locke y Hume","Descartes, Spinoza y Leibniz","Kant, Fichte y Schelling","Marx y Engels"],0,"Bacon, Berkeley, Locke y Hume."],
+["v","Para el empirismo, sin experiencia sensible no hay posibilidad de conocimiento.",0,true,"Todo conocimiento procede de los sentidos."],
+["m","Según el empirismo, el ser humano nace...",["sin conocimiento alguno","con ideas innatas","con la razón ya formada","con el logos universal"],0,"Nace sin conocimiento; se opone a las ideas innatas."],
+["m","Para el empirismo, el conocimiento es...",["a posteriori","a priori","innato","revelado"],0,"A posteriori: viene después de la experiencia."],
+["m","Según Hume, ¿qué es lo primero en el proceso de conocimiento?",["Las impresiones, captadas por los sentidos","Las ideas innatas","La razón","Dios"],0,"Primero las impresiones, después las ideas."],
+["m","Para Hume, las ideas son...",["copias atenuadas (más débiles) de las impresiones","más fuertes que las impresiones","innatas","universales eternos"],0,"Copias atenuadas de las impresiones."],
+["m","¿En qué filósofo antiguo se encuentra el origen del empirismo?",["Aristóteles, con el término «empeiría»","Platón","Sócrates","Epicuro"],0,"Aristóteles usa «empeiría» para el conocimiento por experiencia."],
+["m","Empirismo moderado y empirismo radical corresponden a...",["Locke (moderado) y Hume (radical)","Hume (moderado) y Locke (radical)","Bacon (moderado) y Berkeley (radical)","Descartes (moderado) y Hume (radical)"],0,"Locke = moderado; Hume = radical."],
+["m","¿Qué significa «tabula rasa»?",["Que la mente es como una hoja en blanco al nacer","Que nacemos con ideas innatas","La duda metódica","La razón universal"],0,"La mente nace vacía y la experiencia la va «escribiendo»."]
+]},
+{n:"Materialismo",ev:2,
+au:["Demócrito","Leucipo"],
+con:["Materia (como fundamento de la realidad)","Monismo","Determinismo","Demócrito","Átomos","Reduccionismo","Negación de lo sobrenatural","Causalidad física","Conciencia como fenómeno físico","Leucipo"],
+kx:["ser","conciencia","marx","engels","lucha","historico","epicureismo","atomismo"],
+res:["Corriente presente <b>a lo largo de toda la historia</b> de la filosofía.","Defiende que <b>el ser está por encima del pensar</b>. Marx y Engels: <b>«No es la conciencia la que determina el ser, sino el ser el que determina la conciencia»</b>.","Nuestros <b>pensamientos son un efecto</b> del mundo material en el que vivimos.","Escuelas materialistas: en la Antigüedad, el <b>atomismo de Demócrito y Leucipo</b> y el <b>epicureísmo</b>; después, los <b>materialistas franceses del siglo XVIII</b>.","Su expresión más fuerte: el <b>siglo XIX con Marx</b> y el <b>materialismo histórico</b>: el motor de la historia es la <b>lucha de clases</b>.","Se opone al <b>idealismo</b>, que dice que la realidad material y su historia tienen un carácter <b>lógico o eidético</b> (de ideas)."],
+q:[
+["m","El materialismo defiende la preeminencia...",["del ser sobre el pensar","del pensar sobre el ser","de Dios sobre el mundo","de las ideas innatas"],0,"Del ser sobre el pensar."],
+["m","¿Qué frase de Marx y Engels resume el materialismo?",["«No es la conciencia la que determina el ser, sino el ser el que determina la conciencia»","«No es el ser el que determina la conciencia, sino la conciencia la que determina el ser»","«Pienso, luego existo»","«El hombre es medida de todas las cosas»"],0,"El ser determina la conciencia, no al revés."],
+["m","Para el materialismo, nuestros pensamientos son...",["una consecuencia, un efecto, del mundo material","la causa del mundo material","ideas innatas","copias de las Ideas"],0,"Son un efecto del mundo material que habitamos."],
+["m","¿Qué escuelas materialistas hubo en la Antigüedad?",["El atomismo de Demócrito y Leucipo y el epicureísmo","El estoicismo y la sofística","La escolástica","El platonismo"],0,"Atomismo (Demócrito, Leucipo) y epicureísmo."],
+["m","¿Cuándo aparece la expresión más contundente del materialismo?",["En el siglo XIX, con Marx","En el siglo XVIII, con los franceses","En la Antigüedad, con Demócrito","En la Edad Media"],0,"En el siglo XIX con la filosofía de Marx."],
+["m","En el materialismo histórico, el motor de la historia es...",["la lucha de clases","el desarrollo de la Idea","la voluntad de Dios","la razón universal"],0,"La lucha de clases."],
+["v","El materialismo se contrapone al idealismo.",0,true,"Son corrientes opuestas."],
+["v","El materialismo solo ha existido en el siglo XIX.",0,false,"Está presente a lo largo de toda la historia de la filosofía."],
+["m","¿Cuál NO aparece entre los conceptos del materialismo?",["Monismo","Determinismo","Negación de lo sobrenatural","Ideas innatas"],3,"Las ideas innatas son del racionalismo."],
+["m","Los materialistas franceses son del siglo...",["XVIII","XVII","XIX","XVI"],0,"Del siglo XVIII."]
+]},
+{n:"Idealismo",ev:2,
+au:["Kant","Fichte","Schelling","Hegel"],
+con:["Primacía del pensar sobre el ser","Ideas (como base de la realidad)","Fenómeno y noúmeno","Subjetividad","Inmaterialismo","Hegel","Dialéctica","Autoconciencia","Realidad como construcción mental","Kant"],
+kx:["pensar","eidetico","espiritu","absoluto","alemania"],
+res:["Corriente presente <b>a lo largo de toda la historia</b> de la filosofía.","Defiende que <b>el pensar está por encima del ser</b>: la realidad material y su evolución tienen un carácter <b>lógico o eidético</b> (de ideas).","Máximo desarrollo en los <b>siglos XVIII-XIX en Alemania</b>: <b>Kant</b> (idealismo <b>trascendental</b>), <b>Fichte</b> (<b>subjetivo</b>), <b>Schelling</b> (<b>objetivo</b>) y <b>Hegel</b> (<b>absoluto</b>).","<b>Hegel</b>: concepción <b>dialéctica</b> de la historia, que es el <b>desarrollo de la Idea o Espíritu Absoluto</b>.","<b>Marx invierte</b> este planteamiento (el pensamiento es efecto de lo material) → origen del <b>materialismo histórico</b>.","La historia de la filosofía puede verse como un <b>enfrentamiento constante entre idealismo y materialismo</b>."],
+q:[
+["m","El idealismo defiende la preeminencia...",["del pensar sobre el ser","del ser sobre el pensar","de la materia","de los sentidos"],0,"Del pensar sobre el ser."],
+["m","¿Dónde y cuándo alcanza el idealismo su máximo desarrollo?",["En Alemania, siglos XVIII-XIX","En Francia, siglo XVII","En las Islas Británicas, siglos XVI-XVIII","En Atenas, siglo V a.C."],0,"En Alemania, siglos XVIII-XIX."],
+["m","El idealismo de Kant es...",["trascendental","subjetivo","objetivo","absoluto"],0,"Kant: idealismo trascendental."],
+["m","El idealismo de Fichte es...",["subjetivo","trascendental","absoluto","objetivo"],0,"Fichte: idealismo subjetivo."],
+["m","El idealismo de Schelling es...",["objetivo","subjetivo","absoluto","trascendental"],0,"Schelling: idealismo objetivo."],
+["m","El idealismo de Hegel es...",["absoluto","objetivo","subjetivo","trascendental"],0,"Hegel: idealismo absoluto."],
+["m","Para Hegel, la historia es...",["el desarrollo de la Idea o Espíritu Absoluto","la lucha de clases","fruto del azar","la voluntad de Dios"],0,"El desarrollo de la Idea o Espíritu Absoluto."],
+["m","¿Qué concepción de la historia desarrolla Hegel?",["Dialéctica","Mecanicista","Atomista","Empirista"],0,"Una concepción dialéctica."],
+["v","La inversión del idealismo de Hegel por Marx está en el origen del materialismo histórico.",0,true,"Marx entiende que el pensamiento es efecto de los procesos materiales."],
+["v","Según los apuntes, la historia de la filosofía puede entenderse como un enfrentamiento constante entre idealismo y materialismo.",0,true,"Así terminan los apuntes del idealismo."]
+]},
+{n:"Marxismo",ev:2,
+au:["Marx","Engels","Lenin","Trotski","Reich","Marcuse","Sartre","Althusser"],
+con:["Materialismo histórico","Lucha de clases","Marx","Alienación","Infraestructura y superestructura","Plusvalía","Dictadura del proletariado","Consciencia de clase","Abolición de la propiedad privada","Comunismo"],
+kx:["materia","materialista","engels","clases","conciencia","ser"],
+res:["Nace en el <b>siglo XIX</b> con <b>Marx y Engels</b>.","Es un discurso <b>materialista</b>: la <b>realidad material</b> está detrás de las formas de pensar (frente al idealismo).","Concepción <b>materialista de la historia</b>: la historia es fruto del <b>enfrentamiento entre clases sociales</b>.","Tiene una <b>dimensión práctica y política</b>: la filosofía no solo analiza, también <b>interviene en la realidad para transformarla</b>.","Siglo XX: ligado a la <b>Revolución Rusa</b> (<b>Lenin, Trotski</b>).","Se ha unido a otros discursos: <b>psicoanálisis (Reich, Marcuse)</b>, <b>existencialismo (Sartre)</b> y <b>estructuralismo (Althusser)</b>."],
+q:[
+["m","¿Cuándo y con quién nace el marxismo?",["En el siglo XIX, con Marx y Engels","En el siglo XVIII, con Hegel","En el siglo XX, con Lenin","En el siglo XVII, con Spinoza"],0,"Siglo XIX, Marx y Engels."],
+["m","¿Qué carácter tiene el discurso marxista?",["Materialista","Idealista","Racionalista","Escéptico"],0,"Materialista: la realidad material está detrás de las formas de pensar."],
+["m","Para el marxismo, la historia es fruto de...",["el enfrentamiento constante entre clases sociales","el desarrollo de la Idea","el destino","la voluntad de los grandes hombres"],0,"Del enfrentamiento entre clases sociales."],
+["v","Para el marxismo, la filosofía es solo un instrumento de análisis teórico.",0,false,"También es un instrumento para intervenir en la realidad y transformarla."],
+["m","¿Qué acontecimiento político del siglo XX se vincula al marxismo en los apuntes?",["La Revolución Rusa","La Revolución Francesa","La Reforma protestante","La Revolución Industrial"],0,"La Revolución Rusa."],
+["m","¿Qué teóricos y políticos destacan en la Revolución Rusa?",["Lenin y Trotski","Reich y Marcuse","Sartre y Althusser","Fichte y Schelling"],0,"Lenin y Trotski."],
+["m","¿Con quiénes se asoció el marxismo al psicoanálisis?",["Reich y Marcuse","Sartre","Althusser","Lenin"],0,"Reich y Marcuse."],
+["m","¿Con quién se asoció el marxismo al existencialismo?",["Sartre","Althusser","Reich","Trotski"],0,"Sartre."],
+["m","¿Con quién se asoció el marxismo al estructuralismo?",["Althusser","Sartre","Marcuse","Lenin"],0,"Althusser."],
+["m","¿Cuál NO es un concepto marxista?",["Plusvalía","Alienación","Dictadura del proletariado","Tabula rasa"],3,"Tabula rasa es del empirismo."]
+]}
+];
+
+// Frases para identificar la escuela: [escuela, frase, escuelas que NO se ponen como opción]
+const FR=[
+[0,"«Enseñamos a los jóvenes a convencer a la asamblea defendiendo una postura y también la contraria.»",[]],
+[0,"«La verdad no es igual para todos: depende de quién la mire y de la ocasión.»",[]],
+[0,"«Con la democracia, saber hablar en público se vuelve imprescindible para llegar a gobernar.»",[]],
+[0,"«El hombre es medida de todas las cosas.»",[]],
+[1,"«Los átomos se desvían un poco al caer, y por eso en la naturaleza hay azar.»",[6]],
+[1,"«Calcula bien tus placeres: elige los que no traigan dolor después.»",[]],
+[1,"«No temas a los dioses ni a la muerte; busca solo los placeres necesarios.»",[]],
+[1,"«No existe un alma inmaterial: hay que liberarse de las servidumbres de la religión.»",[6]],
+[2,"«Vive de acuerdo con la naturaleza.»",[]],
+[2,"«La filosofía es como un huevo: la lógica es la cáscara, la física la clara y la ética la yema.»",[]],
+[2,"«Todo está sometido al logos; el sabio acepta su destino con serenidad.»",[]],
+[2,"«Todo cuerpo tiene un principio pasivo, la materia, y uno activo: el fuego o pneûma.»",[]],
+[3,"«Hay que conciliar la filosofía griega con la teología del cristianismo, el judaísmo y el islam.»",[]],
+[3,"«¿Existen realmente los universales o son solo nombres?»",[]],
+[3,"«La existencia de Dios puede demostrarse por cinco vías.»",[]],
+[3,"«La razón y la fe no se oponen: hay que pensar cómo se relacionan.»",[]],
+[4,"«Desconfío de los sentidos porque pueden engañarme; solo me fío de la razón.»",[]],
+[4,"«Pienso, luego existo.»",[]],
+[4,"«Nacemos con ideas innatas; para conocer basta con mirar hacia dentro.»",[]],
+[4,"«Dudo de todo para encontrar una verdad indudable sobre la que construir toda la filosofía.»",[]],
+[5,"«Nada hay en la mente que no haya pasado antes por los sentidos.»",[2]],
+[5,"«Al nacer, la mente es como una hoja en blanco.»",[]],
+[5,"«Primero tenemos impresiones; las ideas solo son copias más débiles de ellas.»",[2]],
+[5,"«Todo nuestro conocimiento es a posteriori: viene de la experiencia.»",[2]],
+[6,"«Todo lo que existe es materia; no hay nada sobrenatural.»",[8,1]],
+[6,"«Nuestros pensamientos son solo un efecto del mundo material en el que vivimos.»",[8]],
+[6,"«Todo está formado por átomos que se mueven según causas necesarias, como decían Demócrito y Leucipo.»",[1,8]],
+[6,"«La conciencia no es más que un fenómeno físico.»",[8]],
+[7,"«El pensar está por encima del ser: la realidad tiene un carácter lógico.»",[]],
+[7,"«La historia es el desarrollo dialéctico de la Idea o Espíritu Absoluto.»",[]],
+[7,"«Distinguimos el fenómeno, lo que se nos aparece, del noúmeno, la cosa en sí.»",[]],
+[7,"«La realidad es una construcción de la mente.»",[]],
+[8,"«La historia de todas las sociedades es la historia de la lucha de clases.»",[6]],
+[8,"«Los filósofos solo han interpretado el mundo; de lo que se trata es de transformarlo.»",[6]],
+[8,"«El capitalista se queda con la plusvalía que produce el trabajador.»",[6]],
+[8,"«Hay que abolir la propiedad privada y llegar al comunismo.»",[6]]
+];
+const RIV=[[2,3,1],[2,6,0],[1,5,0],[4,7,0],[5,7,3],[4,2,6],[8,7,1],[6,4,3],[6,7,1]];
+
+// Relacionar escuelas (más profundo)
+const REL=[
+["m","¿Qué dos escuelas se oponen sobre el origen del conocimiento?",["Racionalismo y empirismo","Epicureísmo y estoicismo","Sofística y escolástica","Marxismo y materialismo"],0,"El racionalismo pone la razón como fuente; el empirismo, la experiencia sensible."],
+["m","¿Qué dos corrientes se enfrentan sobre si manda el ser o el pensar?",["Materialismo e idealismo","Racionalismo y empirismo","Epicureísmo y estoicismo","Sofística y escolástica"],0,"Materialismo: el ser sobre el pensar. Idealismo: el pensar sobre el ser."],
+["m","¿En qué se diferencia el epicureísmo del atomismo de Demócrito?",["Sus átomos se mueven al azar (clinamen), no de forma determinista","Niega que existan los átomos","Es idealista","Defiende ideas innatas"],0,"Epicuro se opone al determinismo de Demócrito por el clinamen."],
+["m","¿Qué concepto comparten epicureísmo y estoicismo en sus listas?",["Ataraxia y autarquía","Logos y tetrafármaco","Clinamen y apatheia","Relativismo y virtud"],0,"Las dos escuelas buscan la imperturbabilidad (ataraxia) y la autosuficiencia (autarquía)."],
+["m","¿En qué se parecen la lógica estoica y el empirismo?",["Para ambos el conocimiento nace de las impresiones de los sentidos","Ambos defienden las ideas innatas","Ambos son relativistas","Ambos se basan en la fe"],0,"La lógica estoica es empirista: el conocimiento parte de las impresiones."],
+["m","El racionalismo se remonta a ______ y el empirismo a ______.",["Platón (y la mayéutica socrática) / Aristóteles","Aristóteles / Platón","Demócrito / Epicuro","Hegel / Marx"],0,"Racionalismo → Platón y Sócrates; empirismo → Aristóteles (empeiría)."],
+["m","¿Qué relación hay entre Hegel y Marx?",["Marx invierte el idealismo de Hegel: el pensamiento es efecto de lo material","Marx continúa el idealismo absoluto de Hegel","Hegel critica el materialismo de Marx","No tienen relación"],0,"La inversión del planteamiento hegeliano por Marx está en el origen del materialismo histórico."],
+["m","En la escolástica, ¿quién tiene influencia platónica y quién aristotélica?",["Platónica: Agustín y Anselmo. Aristotélica: Tomás de Aquino y Averroes","Platónica: Tomás de Aquino. Aristotélica: Agustín","Platónica: Averroes. Aristotélica: Anselmo","Todos son aristotélicos"],0,"Hasta el s. XI, platónica; desde el s. XIII, aristotélica."],
+["m","¿Qué escuela defiende el conocimiento a priori y cuál a posteriori?",["A priori: racionalismo. A posteriori: empirismo","A priori: empirismo. A posteriori: racionalismo","Las dos, a priori","Las dos, a posteriori"],0,"Racionalismo = a priori; empirismo = a posteriori."],
+["m","¿Qué escuela de la 1ª evaluación y cuál de la 2ª tienen el «determinismo» en su lista de conceptos?",["Estoicismo y materialismo","Epicureísmo y racionalismo","Sofística y empirismo","Escolástica e idealismo"],0,"Estoicismo: Destino (Determinismo). Materialismo: Determinismo."],
+["m","Ideas innatas y tabula rasa pertenecen a...",["Ideas innatas: racionalismo. Tabula rasa: empirismo","Ideas innatas: empirismo. Tabula rasa: racionalismo","Las dos, al idealismo","Las dos, al estoicismo"],0,"El racionalismo defiende ideas innatas; el empirismo dice que nacemos sin conocimiento."],
+["m","¿Qué escuela es materialista y además tiene una dimensión política para transformar la realidad?",["Marxismo","Materialismo","Idealismo","Estoicismo"],0,"El marxismo defiende que la filosofía sirve también para transformar la realidad."],
+["m","¿Qué escuela antigua aparece como ejemplo de materialismo y además propone una ética del placer?",["Epicureísmo","Estoicismo","Sofística","Escolástica"],0,"El epicureísmo aparece entre las escuelas materialistas de la Antigüedad."],
+["m","¿Qué escuela relativista fue atacada por Platón, el filósofo al que se remonta el racionalismo?",["Sofística","Epicureísmo","Estoicismo","Escolástica"],0,"La sofística fue duramente atacada por Sócrates y Platón."],
+["m","¿Qué orden cronológico es correcto?",["Sofística → Epicureísmo → Escolástica → Racionalismo → Marxismo","Epicureísmo → Sofística → Racionalismo → Escolástica → Marxismo","Sofística → Escolástica → Epicureísmo → Marxismo → Racionalismo","Escolástica → Sofística → Epicureísmo → Racionalismo → Marxismo"],0,"S. V a.C. → s. IV a.C. → Edad Media → s. XVII-XVIII → s. XIX."],
+["m","¿Qué escuelas tienen la «causalidad» en su lista de conceptos?",["Empirismo (causalidad) y materialismo (causalidad física)","Racionalismo e idealismo","Sofística y estoicismo","Escolástica y marxismo"],0,"Empirismo: Causalidad. Materialismo: Causalidad física."],
+["m","«Dios como garante del conocimiento» es de ______ y «negación de lo sobrenatural» de ______.",["racionalismo / materialismo","escolástica / marxismo","idealismo / empirismo","estoicismo / epicureísmo"],0,"Racionalismo (Descartes) y materialismo."],
+["m","¿En qué listas de conceptos aparece el conocimiento «a posteriori»?",["Empirismo y escolástica","Solo racionalismo","Idealismo y marxismo","Sofística y estoicismo"],0,"Empirismo: Conocimiento a posteriori. Escolástica: Conocimiento a posteriori y a priori."],
+["v","El «logos» es concepto clave de la sofística (palabra) y del estoicismo (razón universal).",0,true,"Aparece en las dos listas con sentidos distintos."],
+["v","Kant pertenece al empirismo.",0,false,"Kant es idealista (idealismo trascendental)."],
+["v","Bacon aparece en los apuntes como autor empirista.",0,true,"Bacon, Berkeley, Locke y Hume."],
+["v","Según los apuntes, Demócrito y Leucipo son conceptos del epicureísmo.",0,false,"Aparecen en la lista del materialismo (atomismo). El epicureísmo se opone al determinismo de Demócrito."],
+["v","El marxismo se ha asociado con el psicoanálisis, el existencialismo y el estructuralismo.",0,true,"Reich y Marcuse, Sartre, Althusser."],
+["v","Tanto el estoicismo como el materialismo son corrientes que solo existieron en la Antigüedad.",0,false,"El materialismo está presente en toda la historia; el estoicismo es helenístico y romano."]
+];
+
+const GLOS=[
+["relativismo","Idea de que la verdad no es absoluta: depende de la persona y de las circunstancias."],
+["retórica","Arte de hablar bien en público para convencer."],
+["persuasión","Capacidad de convencer a alguien."],
+["erística","Arte de discutir para ganar el debate, aunque no se tenga razón."],
+["convencionalismo","Idea de que las leyes y normas son acuerdos humanos, no algo natural."],
+["arete","Excelencia o virtud: ser el mejor en lo que uno hace."],
+["kairos","La ocasión, el momento oportuno y sus circunstancias."],
+["logos","Palabra o discurso (sofística); razón universal que ordena el cosmos (estoicismo)."],
+["devenir","El cambio continuo de las cosas."],
+["ataraxia","Imperturbabilidad: tranquilidad del ánimo, sin preocupaciones."],
+["aponía","Ausencia de dolor físico."],
+["hedonismo","Teoría ética que pone el placer como objetivo de la vida."],
+["tetrafármaco","El «cuádruple remedio» de Epicuro contra el miedo y el sufrimiento."],
+["clinamen","Pequeña desviación de los átomos al caer, que introduce el azar."],
+["autarquía","Autosuficiencia: no depender de los demás ni de lo externo."],
+["eudaimonía","Felicidad, vida lograda."],
+["apatheia","Ausencia de pasiones; serenidad ante lo que pasa."],
+["apátheia","Ausencia de pasiones; serenidad ante lo que pasa."],
+["prohairesis","Voluntad o elección moral."],
+["stoá","Pórtico; lugar donde estaba la escuela estoica."],
+["helenístico","Período griego posterior a Alejandro Magno (desde finales del s. IV a.C.)."],
+["corporeísta","Que considera que todo lo real es cuerpo."],
+["hýle","Materia: el principio pasivo de los cuerpos."],
+["pneûma","Espíritu o soplo: principio activo de los cuerpos para los estoicos."],
+["determinismo","Idea de que todo lo que pasa está fijado por causas necesarias."],
+["teología","Estudio de Dios."],
+["monoteístas","Religiones que creen en un solo Dios."],
+["universales","Conceptos generales («hombre», «árbol»); se discute si existen de verdad o son solo nombres."],
+["realismo","En la polémica de los universales: los universales existen realmente."],
+["nominalismo","En la polémica de los universales: los universales son solo nombres."],
+["estagirita","Aristóteles (nació en Estagira)."],
+["argumento ontológico","Prueba de Anselmo: Dios existe porque es lo más grande que se puede pensar."],
+["sustancia y accidentes","Sustancia: lo que una cosa es; accidentes: cualidades que puede tener o no."],
+["acto y potencia","Acto: lo que algo ya es; potencia: lo que puede llegar a ser."],
+["causa primera","Lo que causa todo sin ser causado: Dios."],
+["analogía del ser","Las cosas «son» de forma parecida pero no igual (Dios y las criaturas)."],
+["epistemológico","Relativo al conocimiento: cómo y qué podemos conocer."],
+["epistemología","Parte de la filosofía que estudia el conocimiento."],
+["mayéutica","Método de Sócrates: preguntar para que el otro «dé a luz» la verdad que lleva dentro."],
+["a priori","Conocimiento independiente de la experiencia."],
+["a posteriori","Conocimiento que viene después de la experiencia."],
+["ideas innatas","Ideas con las que nacemos, sin aprenderlas."],
+["introspección","Mirar hacia dentro de uno mismo para conocer."],
+["duda metódica","Método de Descartes: dudar de todo para encontrar algo indudable."],
+["cogito ergo sum","«Pienso, luego existo» (Descartes)."],
+["res cogitans","Sustancia pensante: la mente."],
+["res extensa","Sustancia extensa: el cuerpo, la materia."],
+["dualismo","Idea de que hay dos realidades distintas: mente y cuerpo."],
+["tabula rasa","La mente al nacer es una hoja en blanco."],
+["impresiones","Para Hume, lo que captamos directamente con los sentidos."],
+["empeiría","Palabra griega de Aristóteles para el conocimiento por experiencia."],
+["preeminencia","Superioridad, estar por encima."],
+["monismo","Idea de que toda la realidad es de un solo tipo (por ejemplo, solo materia)."],
+["reduccionismo","Explicar todo reduciéndolo a algo más simple (por ejemplo, a materia)."],
+["eidético","Relativo a las ideas o esencias."],
+["fenómeno y noúmeno","Fenómeno: lo que se nos aparece; noúmeno: la cosa en sí, que no conocemos (Kant)."],
+["inmaterialismo","Idea de que la realidad no es material."],
+["dialéctica","Avance por oposición de contrarios (tesis, antítesis, síntesis)."],
+["autoconciencia","Conciencia de uno mismo."],
+["materialismo histórico","Teoría de Marx: la historia se explica por las condiciones materiales y la lucha de clases."],
+["lucha de clases","Enfrentamiento entre grupos sociales con intereses opuestos (burguesía y proletariado)."],
+["alienación","Cuando el trabajador se siente ajeno a sí mismo y a lo que produce."],
+["infraestructura y superestructura","Infraestructura: la economía; superestructura: leyes, religión, ideas… que dependen de ella."],
+["plusvalía","Valor que produce el trabajador y del que se queda el capitalista."],
+["dictadura del proletariado","Etapa en la que la clase obrera toma el poder antes del comunismo."],
+["proletariado","Clase obrera, que vive de su trabajo."],
+["psicoanálisis","Teoría de Freud sobre el inconsciente."],
+["existencialismo","Filosofía centrada en la existencia y la libertad (Sartre)."],
+["estructuralismo","Corriente que explica la realidad a partir de estructuras."]
+];
+
+const Q2=[
+[["v","La sofística es una escuela medieval.",0,false,"Es un movimiento cultural de la Atenas del siglo V a.C."],
+["m","¿Con qué reformas culmina la democratización de Atenas?",["Las de Pericles","Las de Solón","Las de Alejandro Magno","Las de Zenón"],0,"Culmina con las reformas de Pericles."],
+["m","Con la democracia, ¿qué adquiere una relevancia política fundamental?",["El logos, la palabra","El ejército","La religión","El comercio"],0,"El logos, la palabra."],
+["v","Los sofistas enseñaban a hablar en público.",0,true,"Enseñaban a hablar en público a los hijos de los nuevos ricos."],
+["m","¿Qué buscaba el sofista que consiguiera su discípulo?",["Convencer al auditorio","Encontrar una verdad absoluta","Aceptar el destino","Conocer a Dios"],0,"Convencer al auditorio."],
+["v","Gorgias es uno de los sofistas destacados.",0,true,"Junto con Protágoras."],
+["m","Completa a Protágoras: «El hombre es medida de todas las cosas, de las que son en cuanto que son y…»",["de las que no son en cuanto que no son","de las que serán en el futuro","de los dioses en cuanto que dioses","de la naturaleza en cuanto que naturaleza"],0,"«…de las que no son en cuanto que no son»."],
+["v","Para los sofistas, la verdad es la misma para todos y en todo momento.",0,false,"Depende del sujeto y de la ocasión (relativismo)."],
+["m","¿Quiénes atacaron duramente la sofística?",["Sócrates y Platón","Epicuro y Lucrecio","Pericles y Gorgias","Zenón y Séneca"],0,"Sócrates y Platón."],
+["m","¿Cuál de estos conceptos NO es de la sofística?",["Retórica","Erística","Convencionalismo","Clinamen"],3,"El clinamen es del epicureísmo."]],
+[["v","El epicureísmo nace en Roma.",0,false,"Nace en Grecia en el siglo IV a.C.; Lucrecio lo desarrolla después en Roma."],
+["m","¿Cómo se llama la inclinación de los átomos al caer?",["Clinamen","Logos","Pneûma","Kairos"],0,"Clinamen."],
+["v","Epicuro defiende buscar cualquier placer, aunque luego traiga dolor.",0,false,"Busca un placer sin implicaciones negativas (cálculo de placeres)."],
+["m","Según el tetrafármaco, el miedo al dolor se supera porque el dolor...",["dura poco tiempo","no existe","es necesario","lo envían los dioses"],0,"El dolor dura poco tiempo."],
+["m","¿Qué dice el tetrafármaco sobre los placeres?",["Buscar solo los placeres necesarios","Buscar todos los placeres posibles","Renunciar a todo placer","El placer es difícil de alcanzar"],0,"Buscar solo los placeres necesarios: el placer bien entendido es fácil de alcanzar."],
+["v","El epicureísmo intenta liberar al ser humano de las servidumbres de la religión.",0,true,"Es una de las primeras filosofías que lo intenta."],
+["m","¿Cuál de estos conceptos es epicúreo?",["Amistad","Erística","Prohairesis","Universales"],0,"La amistad está en la lista del epicureísmo."],
+["m","«Eudaimonía» significa...",["felicidad","imperturbabilidad","autosuficiencia","ausencia de dolor"],0,"Felicidad."],
+["v","Lucrecio era romano.",0,true,"El romano Lucrecio desarrolló el epicureísmo."],
+["m","¿A qué atomismo se opone el epicureísmo?",["Al atomismo determinista de Demócrito","Al atomismo de Lucrecio","Al atomismo estoico","A ninguno"],0,"Se opone al determinismo de Demócrito."]],
+[["m","¿A qué período pertenece el estoicismo?",["Helenístico","Medieval","Moderno","Atenas democrática del s. V a.C."],0,"Al período helenístico."],
+["m","¿En qué años vivió Zenón de Citio?",["333-263 a.C.","469-399 a.C.","341-270 a.C.","1225-1274"],0,"333-263 a.C."],
+["m","En el huevo estoico, la lógica es...",["la cáscara","la yema","la clara","el centro"],0,"La cáscara."],
+["m","En el huevo estoico, la física es...",["la clara","la cáscara","la yema","todo el huevo"],0,"La clara."],
+["v","La lógica estoica es racionalista y se basa en ideas innatas.",0,false,"Es empirista: parte de las impresiones de los sentidos."],
+["m","¿Cómo se llama la física estoica según la cual todo es cuerpo?",["Corporeísmo","Atomismo","Dualismo","Idealismo"],0,"Teoría corporeísta."],
+["m","El principio pasivo de los cuerpos (la materia) se llama...",["hýle","pyr","pneûma","logos"],0,"Hýle."],
+["v","Para el estoico, ante la necesidad absoluta del cosmos solo cabe aceptar el destino.",0,true,"Esa es la actitud del sabio."],
+["m","«Prohairesis» significa...",["voluntad o elección moral","ausencia de pasiones","autosuficiencia","razón universal"],0,"Voluntad o elección moral."],
+["m","¿Cuál de estos autores NO es estoico?",["Séneca","Marco Aurelio","Cicerón","Lucrecio"],3,"Lucrecio es epicúreo."]],
+[["m","¿En qué época se sitúa la escolástica?",["Edad Media","Antigüedad griega","Siglo XVII","Siglo XIX"],0,"Es una escuela medieval."],
+["m","¿Qué tres religiones intenta conciliar con la filosofía griega?",["Cristianismo, judaísmo e islam","Cristianismo, budismo e islam","Solo el cristianismo","Judaísmo, hinduismo e islam"],0,"Las tres grandes monoteístas."],
+["v","Hasta el siglo XI domina en la escolástica la influencia de Aristóteles.",0,false,"Hasta el siglo XI domina la influencia platónica."],
+["m","¿Cómo llaman los apuntes a Aristóteles?",["El Estagirita","El Ateniense","El Divino","El Sabio de Citio"],0,"El Estagirita."],
+["m","¿En qué siglos domina la influencia aristotélica?",["Del XIII al XIV","Del V al XI","Del XVII al XVIII","Del IV a.C. al I"],0,"A partir del siglo XIII y hasta el XIV."],
+["v","Averroes es un autor escolástico de influencia aristotélica.",0,true,"Junto con Tomás de Aquino."],
+["m","¿Para qué sirven las Cinco Vías?",["Para demostrar la existencia de Dios","Para explicar la lucha de clases","Para clasificar los placeres","Para dividir la filosofía"],0,"Son demostraciones de la existencia de Dios."],
+["m","¿Qué dos posturas aparecen en la polémica de los universales?",["Realismo y nominalismo","Monismo y dualismo","Empirismo e innatismo","Idealismo y materialismo"],0,"Realismo y nominalismo."],
+["m","¿Cuál de estos conceptos es escolástico?",["Acto y potencia","Tabula rasa","Plusvalía","Clinamen"],0,"Acto y potencia."],
+["v","La relación entre razón y fe es un tema fundamental de la escolástica.",0,true,"Es uno de sus tres grandes temas."]],
+[["m","¿Cuál es la escuela rival del racionalismo?",["El empirismo","El idealismo","El marxismo","La escolástica"],0,"El empirismo."],
+["v","Spinoza y Leibniz son racionalistas.",0,true,"Junto con Descartes."],
+["m","¿Por qué el racionalismo desconfía de los sentidos?",["Porque pueden resultar engañosos","Porque son innatos","Porque lo prohíbe la Iglesia","Porque no existen"],0,"Porque el conocimiento sensible puede resultar engañoso."],
+["m","¿Cómo se llama el método de Descartes para encontrar una verdad indudable?",["Duda metódica universal","Inducción","Dialéctica","Mayéutica"],0,"La duda metódica universal."],
+["m","«Cogito ergo sum» significa...",["Pienso, luego existo","Dudo, luego pienso","Siento, luego existo","Existo, luego pienso"],0,"Pienso, luego existo."],
+["m","Para Descartes, la mente es...",["sustancia pensante (res cogitans)","sustancia extensa (res extensa)","una tabula rasa","un conjunto de átomos"],0,"Res cogitans."],
+["m","La materia, para Descartes, es...",["sustancia extensa (res extensa)","sustancia pensante (res cogitans)","una idea innata","un fenómeno"],0,"Res extensa."],
+["v","Para el racionalismo, las ideas innatas se adquieren con la experiencia.",0,false,"Se tienen desde el nacimiento."],
+["m","¿Qué concepto racionalista separa mente y cuerpo?",["Dualismo mente-cuerpo","Monismo","Reduccionismo","Inmaterialismo"],0,"El dualismo mente-cuerpo."],
+["m","¿Qué papel tiene Dios en la lista de conceptos del racionalismo?",["Garante del conocimiento","Motor de la lucha de clases","Ninguno","Causa del relativismo"],0,"Dios como garante del conocimiento."]],
+[["v","El empirismo es un planteamiento opuesto al racionalismo.",0,true,"Lo dicen los apuntes."],
+["m","¿Qué teoría racionalista rechaza el empirismo?",["La de las ideas innatas","La de la lucha de clases","La de los universales","La del clinamen"],0,"La teoría de las ideas innatas."],
+["m","Según el empirismo, ¿qué va dando conocimiento a las personas?",["La experiencia sensible","La razón pura","Las ideas innatas","La fe"],0,"La experiencia sensible."],
+["m","¿De qué palabra griega procede «empirismo»?",["Empeiría","Episteme","Eidos","Ethos"],0,"De empeiría, término que usa Aristóteles."],
+["v","Para Hume, las impresiones son copias de las ideas.",0,false,"Al revés: las ideas son copias atenuadas de las impresiones."],
+["m","¿Qué tipo de empirismo defiende Hume?",["Radical","Moderado","Racionalista","Trascendental"],0,"Empirismo radical."],
+["m","¿Qué tipo de empirismo defiende Locke?",["Moderado","Radical","Absoluto","Dialéctico"],0,"Empirismo moderado."],
+["m","¿Qué método, de lo concreto a lo general, está en la lista empirista?",["Inducción","Deducción","Introspección","Dialéctica"],0,"La inducción."],
+["m","¿Cuál de estos conceptos es empirista?",["Ideas simples y complejas","Ideas innatas","Res cogitans","Dialéctica"],0,"Ideas simples y complejas."],
+["v","Berkeley es uno de los autores empiristas.",0,true,"Bacon, Berkeley, Locke y Hume."]],
+[["v","Para el materialismo, el mundo material es un efecto de nuestros pensamientos.",0,false,"Al revés: los pensamientos son un efecto del mundo material."],
+["m","¿Qué afirma el monismo materialista?",["Que toda la realidad es de un solo tipo: materia","Que hay dos sustancias","Que todo es idea","Que hay muchas sustancias distintas"],0,"Un solo tipo de realidad: la materia."],
+["m","¿Qué atomistas aparecen en el materialismo?",["Demócrito y Leucipo","Epicuro y Zenón","Descartes y Leibniz","Kant y Hegel"],0,"Demócrito y Leucipo."],
+["m","¿Qué desarrolla Marx dentro del materialismo?",["El materialismo histórico","El idealismo absoluto","El empirismo radical","La duda metódica"],0,"El materialismo histórico."],
+["m","¿Qué defiende el idealismo, al que se contrapone el materialismo?",["Que la realidad material tiene un carácter lógico o eidético","Que todo es materia","Que hay que transformar el mundo","Que todo viene de los sentidos"],0,"Un carácter lógico o eidético."],
+["v","El materialismo niega lo sobrenatural.",0,true,"Está en su lista de conceptos."],
+["m","Para el materialismo, la conciencia es...",["un fenómeno físico","una sustancia inmaterial","una idea innata","el Espíritu Absoluto"],0,"Un fenómeno físico."],
+["m","¿Qué tipo de causalidad aparece en el materialismo?",["Causalidad física","Causalidad divina","Causalidad final","Ninguna"],0,"Causalidad física."],
+["v","Los apuntes citan el epicureísmo como materialismo de la Antigüedad.",0,true,"Junto al atomismo de Demócrito y Leucipo."],
+["m","¿Cuál de estos conceptos es materialista?",["Reduccionismo","Fenómeno y noúmeno","Tabula rasa","Ataraxia"],0,"Reduccionismo."]],
+[["v","Para el idealismo, el pensamiento es un efecto de los procesos materiales.",0,false,"Eso es materialismo. El idealismo pone el pensar por encima del ser."],
+["m","¿Qué pareja de conceptos idealista distingue lo que se nos aparece de la cosa en sí?",["Fenómeno y noúmeno","Acto y potencia","Res cogitans y res extensa","Infraestructura y superestructura"],0,"Fenómeno y noúmeno."],
+["m","¿Qué autores idealistas alemanes citan los apuntes?",["Kant, Fichte, Schelling y Hegel","Marx, Engels, Lenin y Trotski","Descartes, Spinoza, Leibniz y Kant","Bacon, Locke, Berkeley y Hume"],0,"Kant, Fichte, Schelling y Hegel."],
+["v","El idealismo solo ha existido en la Alemania de los siglos XVIII-XIX.",0,false,"Está presente en toda la historia; allí tuvo su máximo desarrollo."],
+["m","Para Hegel, la historia es el desarrollo de...",["la Idea o Espíritu Absoluto","la materia","la lucha de clases","los átomos"],0,"De la Idea o Espíritu Absoluto."],
+["m","¿Quién invierte el planteamiento de Hegel?",["Marx","Kant","Fichte","Hume"],0,"Marx."],
+["m","¿Cuál de estos conceptos es idealista?",["Autoconciencia","Plusvalía","Clinamen","Tabula rasa"],0,"Autoconciencia."],
+["m","«La realidad es una construcción mental» pertenece al...",["idealismo","materialismo","empirismo","estoicismo"],0,"Idealismo."],
+["m","«Inmaterialismo» significa que la realidad...",["no es material","es solo materia","está hecha de átomos","es relativa"],0,"No es material."],
+["v","El idealismo hegeliano entiende la historia de forma dialéctica.",0,true,"Concepción dialéctica de la historia."]],
+[["v","El marxismo surge en el siglo XVIII con Hegel.",0,false,"Surge en el siglo XIX con Marx y Engels."],
+["m","Según el marxismo, ¿qué hay detrás de las formas de pensar?",["La realidad material","Las ideas innatas","Dios","El Espíritu Absoluto"],0,"La realidad material."],
+["m","¿A qué discurso se contrapone el marxismo?",["Al idealista","Al materialista","Al empirista","Al estoico"],0,"Al idealista."],
+["m","Además de la teórica, ¿qué dimensión tiene el marxismo?",["Práctica y política","Religiosa","Solo estética","Médica"],0,"Práctica y política: transformar la realidad."],
+["m","La plusvalía es...",["el valor que produce el trabajador y del que se queda el capitalista","el salario justo","una idea innata","un tipo de placer"],0,"Lo que produce el trabajador y se queda el capitalista."],
+["m","¿Qué etapa lleva, según el marxismo, hacia el comunismo?",["La dictadura del proletariado","El despotismo ilustrado","La monarquía absoluta","El feudalismo"],0,"La dictadura del proletariado."],
+["m","Entre infraestructura y superestructura, ¿cuál es la base económica?",["La infraestructura","La superestructura","Las dos por igual","Ninguna"],0,"La infraestructura (economía)."],
+["v","El marxismo defiende la abolición de la propiedad privada.",0,true,"Está en su lista de conceptos."],
+["m","¿Qué autor relaciona marxismo y existencialismo?",["Sartre","Reich","Althusser","Trotski"],0,"Sartre."],
+["m","La «consciencia de clase» es...",["que los trabajadores se reconozcan como clase con intereses comunes","la conciencia como fenómeno físico","la autoconciencia de Hegel","el cogito de Descartes"],0,"Reconocerse como clase con intereses comunes."]]
+];
+const FR2=[
+[0,"«Lo que es verdad para ti puede no serlo para mí.»",[]],
+[0,"«Te enseño retórica para que ganes cualquier debate en la asamblea.»",[]],
+[1,"«La muerte no es nada para nosotros: no hay que temerla.»",[]],
+[1,"«El sabio vive con sus amigos disfrutando de placeres sencillos y necesarios.»",[2]],
+[2,"«No te alteres por lo que no depende de ti: acepta el destino.»",[1]],
+[2,"«Todo el cosmos está gobernado por una razón universal, el logos.»",[0]],
+[3,"«Dios es aquello mayor que lo cual nada puede pensarse.»",[4]],
+[3,"«Hay que usar a Aristóteles para entender mejor la fe.»",[]],
+[4,"«Mente y cuerpo son dos sustancias distintas: res cogitans y res extensa.»",[]],
+[4,"«Dios garantiza que lo que pienso con claridad es verdad.»",[3]],
+[5,"«No hay ideas innatas: todo lo aprendemos por la experiencia.»",[]],
+[5,"«Solo vale como conocimiento lo que tiene evidencia empírica.»",[2]],
+[6,"«Explicar la mente es reducirla a procesos físicos.»",[8]],
+[6,"«Toda la realidad es de un solo tipo: materia.»",[8,1]],
+[7,"«Las cosas solo existen en cuanto son pensadas.»",[]],
+[7,"«El sujeto construye la realidad con su conciencia.»",[]],
+[8,"«El trabajador está alienado: no se reconoce en lo que produce.»",[6]],
+[8,"«La economía determina las leyes, la religión y las ideas de una sociedad.»",[6]]
+];
+const REL2=[
+["m","¿Qué escuela de la 2ª evaluación comparte con el epicureísmo que no existe nada inmaterial?",["Materialismo","Idealismo","Racionalismo","Escolástica"],0,"Epicureísmo: no hay alma inmaterial. Materialismo: negación de lo sobrenatural."],
+["m","La duda metódica de Descartes busca algo que la sofística negaba. ¿Qué?",["Una verdad innegable, igual para todos","El placer","La persuasión","El destino"],0,"Descartes busca una verdad indudable; los sofistas eran relativistas."],
+["m","¿Cuál de estos conceptos de «necesidad» es estoico?",["Destino (Determinismo)","Materialismo histórico","Lucha de clases","Plusvalía"],0,"El destino o determinismo cósmico es estoico."],
+["m","¿Qué escuelas tienen influencia de Platón según los apuntes?",["El racionalismo y la escolástica de Agustín y Anselmo","El empirismo y el marxismo","El epicureísmo y el estoicismo","El materialismo y el idealismo"],0,"El racionalismo se remonta a Platón; Agustín y Anselmo son de influencia platónica."],
+["m","¿Qué escuelas tienen influencia de Aristóteles según los apuntes?",["El empirismo y la escolástica de Tomás de Aquino y Averroes","El racionalismo y el idealismo","La sofística y el estoicismo","El marxismo y el materialismo"],0,"Empirismo (empeiría) y escolástica aristotélica."],
+["v","Tanto la escolástica como el racionalismo dan un papel a Dios en su filosofía.",0,true,"Escolástica: demostraciones de Dios. Racionalismo: Dios como garante del conocimiento."],
+["m","¿Qué diferencia el relativismo sofista de la «verdad necesaria» racionalista?",["Para uno la verdad depende del sujeto; para el otro hay verdades que no pueden ser de otra forma","Los dos dicen que la verdad depende del sujeto","Los dos niegan la verdad","No hay diferencia"],0,"Relativismo frente a verdad necesaria."],
+["m","¿Qué escuela usa el logos como palabra para convencer y cuál como razón universal?",["Sofística / estoicismo","Estoicismo / sofística","Escolástica / idealismo","Marxismo / materialismo"],0,"Sofística: logos = palabra. Estoicismo: logos = razón universal."],
+["m","¿Qué escuela nace en el siglo XIX?",["El marxismo","El racionalismo","El estoicismo","La escolástica"],0,"El marxismo, con Marx y Engels."],
+["m","¿Qué escuelas se desarrollan sobre todo en la Edad Moderna (siglos XVI-XVIII)?",["Racionalismo y empirismo","Idealismo y marxismo","Epicureísmo y estoicismo","Sofística y escolástica"],0,"Racionalismo (XVII-XVIII) y empirismo (XVI-XVIII)."],
+["v","El monismo (materialismo) y el dualismo mente-cuerpo (racionalismo) son posturas opuestas.",0,true,"Monismo: un solo tipo de realidad. Dualismo: dos sustancias."],
+["v","La «autoconciencia» es un concepto marxista.",0,false,"Es idealista. El marxista es la «consciencia de clase»."]
+];
+
+const TEMA=[[0, "La sofística es un movimiento cultural que se desarrolla en la Atenas del siglo V a.C."], [0, "Como consecuencia del proceso de democratización que se produce en Atenas en los siglos VI-V a.C., y que culmina en las reformas de Pericles, el logos, la palabra, adquiere una relevancia política fundamental."], [0, "Los sofistas serán los encargados de enseñar a hablar en público a los hijos de los nuevos ricos, que aspiran a ser la nueva clase dirigente."], [0, "El objetivo del sofista es enseñar a su discípulo a convencer al auditorio, capacitándole para defender una postura y la contraria."], [0, "Entre los sofistas destacan Gorgias y Protágoras, quien estableció que “el hombre es medida de todas las cosas, de las que son en cuanto que son y de las que no son en cuanto que no son”, poniendo de esta manera las bases del relativismo, pues para los sofistas la verdad depende de los intereses o características del sujeto y de las circunstancias, de la ocasión (kairos)."], [0, "La sofística sintonizó con las posiciones democráticas y fue duramente atacada por Sócrates y Platón."], [1, "Escuela filosófica que nace en el siglo IV a.C. en Grecia de la mano de Epicuro y que será desarrollada posteriormente por el romano Lucrecio."], [1, "Desde una perspectiva física, el epicureísmo defiende que la naturaleza está compuesta de átomos que se mueven de manera aleatoria, azarosa, debido a una cierta inclinación en su caída (clinamen)."], [1, "Por ello, se opone al atomismo determinista de Demócrito."], [1, "Desde una perspectiva ética, Epicuro defiende la búsqueda del placer, pero un placer sin implicaciones negativas que lo puedan empañar, pues se busca alcanzar la ataraxia, la ausencia de dolor."], [1, "Por ello aplica lo que se conoce como el cálculo de placeres."], [1, "En todo caso, su doctrina se puede resumir a través del “cuádruple remedio” (tetrafarmakon):"], [1, "1) Liberarse del temor a los dioses y al más allá."], [1, "2) Liberarse del miedo a la muerte."], [1, "3) Buscar solo placeres necesarios."], [1, "El placer, correctamente entendido, es fácil de alcanzar."], [1, "4) Superar el miedo al destino adverso y al dolor, que dura poco tiempo."], [1, "La filosofía epicúrea es una de las primeras que intenta liberar al ser humano de las 1 servidumbres de la religión y que entiende que no existe un alma inmaterial."], [2, "El Estoicismo es una corriente filosófica del período helenístico cuyo nombre proviene del lugar en el su fundador Zenón de Citio (333-263 a.C.) ubicó la sede de la escuela, que estaba situada en un pórtico o stoá."], [2, "Otros autores de época romana son Cicerón, Séneca o Marco Aurelio."], [2, "Desde Zenón, los estoicos dividían la filosofía en tres partes que comparaban a las partes de un huevo: lógica (cáscara), física (clara) y ética (yema)."], [2, "Su teoría del conocimiento (lógica material) es empirista."], [2, "Es decir, según los estoicos el conocimiento se origina a partir de las impresiones recibidas por los sentidos."], [2, "En física desarrollaron una teoría corporeísta ."], [2, "Según los estoicos todos los cuerpos están hechos de dos principios inseparables: uno pasivo: la materia (hýle) y otro activo: la razón (logos), fuego (pyr) o espíritu (pneûma)."], [2, "La ética estoica se funda en su determinismo cósmico."], [2, "Ante esta necesidad absoluta del cosmos, la actitud del sabio solamente puede ser la de aceptar el destino, ya que, puesto que todo está sometido al logos, todo es racional y justo."], [2, "De esta sumisión a la necesidad de la naturaleza se infiere la máxima que resume la moral estoica:"], [2, "“vive de acuerdo con la naturaleza”."], [2, "Esta aceptación del destino conduce a la tranquilidad del ánimo y a la imperturbabilidad (apátheia)."], [3, "Escuela filosófica medieval fruto del intento de conciliación de la tradición filosófica griega con el discurso teológico de las tres grandes monoteístas (cristianismo, judaísmo e islam)."], [3, "En un primer momento, hasta el siglo XI, la escolástica tiene una mayor influencia platónica, en autores como Agustín de Hipona o Anselmo de Canterbury, mientras que, a partir del siglo XIII y hasta el XIV, con la traducción de Aristóteles, es el Estagirita el que produce una mayor influencia, como puede apreciarse en Tomás de Aquino y Averroes."], [3, "Sus temas fundamentales son la polémica en torno a los universales (realismo/nominalismo), la relación entre Razón y Fe y las demostraciones de la existencia de Dios."], [3, "En este último tema destacan el Argumento Ontológico, de Anselmo de Canterbury, de filiación platónica, y las Cinco Vías, de Tomás de Aquino, de influencia aristotélica."], [4, "Escuela filosófica que se desarrolla especialmente en los XVII y XVIII."], [4, "Sus máximos representantes son Descartes, Spinoza y Leibniz, aunque como actitud epistemológica podemos remontarlo a la filosofía de Platón y a la mayéutica socrática."], [4, "El racionalismo, a diferencia de su escuela rival, el empirismo, entiende que el instrumento epistemológico fundamental es la razón y desconfía del conocimiento adquirido por vía sensible, ya que puede resultar engañoso."], [4, "Defiende el conocimiento “a priori”, es decir, sin experiencia sensible, y la existencia de ideas innatas, que el sujeto posee en su interior desde el momento mismo de su nacimiento."], [4, "Por eso, defiende la introspección como método de conocimiento."], [4, "Descartes, a través de su duda metódica universal, buscará una verdad que resulte innegable sobre la que fundamentar todo el edificio filosófico."], [4, "Para Descartes, tal como establece en su Discurso del método, esa verdad es la propia existencia del sujeto como sustancia pensante, lo que se expresa en su conocida frase, “cogito ergo sum”, pienso luego existo."], [5, "Escuela filosófica que encuentra su máximo desarrollo entre los siglos XVI-XVIII en la Islas Británicas de la mano de autores como Bacon, Berkeley, Locke o Hume."], [5, "El empirismo plantea que todo conocimiento debe proceder de los sentidos, es decir, que sin experiencia sensible no hay posibilidad de conocimiento."], [5, "Desde este punto de vista es, por lo tanto, un planteamiento opuesto al del racionalismo."], [5, "El empirismo defiende que el ser humano nace sin conocimiento alguno, oponiéndose así a la teoría racionalista de las ideas innatas, con lo que será la experiencia sensible la que irá proporcionando conocimiento a los sujetos."], [5, "Si el racionalismo plantea una epistemología apriorística, el empirismo se caracteriza por entender que el conocimiento es a posteriori."], [5, "Hume, por mencionar un autor, plantea que en el proceso de conocimiento lo primero son las impresiones, que captamos con los sentidos, y posteriormente las ideas, que son copias atenuadas de las anteriores."], [5, "El origen del empirismo podemos encontrarlo en la filosofía de Aristóteles, quien utiliza el término griego “empeiría”, del que procede el concepto, para designar un conocimiento derivado de la experiencia."], [6, "Corriente filosófica presente a todo lo largo de la historia de la filosofía."], [6, "El materialismo plantea la preeminencia del ser sobre el pensar, tal como se sintetiza en la siguiente frase de Marx y Engels:"], [6, "“No es la conciencia la que determina el ser, sino el ser el que determina la conciencia”."], [6, "Es decir, para el materialismo nuestros pensamientos son una consecuencia, un efecto, del mundo material que habitamos."], [6, "A lo largo de la historia, el materialismo se ha manifestado en diferentes escuelas, como, en la Antigüedad, el atomismo de Demócrito y Leucipo y el epicureísmo, o los materialistas franceses del XVIII."], [6, "Sin embargo, su expresión más contundente aparece en el siglo XIX con la filosofía de Marx, quien desarrollará el materialismo histórico, en el que se entiende que el motor de la historia es la lucha de clases."], [6, "El materialismo se contrapone al idealismo, que defiende que la realidad material, así como su evolución histórica tienen un carácter lógico o eidético."], [7, "Corriente filosófica presente a todo lo largo de la historia de la filosofía."], [7, "El idealismo defiende la preminencia del pensar sobre el ser, es decir, entiende que la realidad material, así como su evolución, tienen un carácter lógico o eidético."], [7, "Como escuela filosófica alcanza su máximo desarrollo en los siglos XVIII-XIX en Alemania, de la mano de autores como Kant (idealismo transcendental), Fichte (idealismo subjetivo), Schelling (idealismo objetivo) y Hegel (idealismo absoluto)."], [7, "El idealismo hegeliano desarrolla una concepción dialéctica de la historia en la que ésta es entendida como desarrollo de la Idea o Espíritu Absoluto."], [7, "La inversión de este planteamiento por Marx, es decir, la comprensión de que el pensamiento es efecto de los procesos materiales, está en el origen del materialismo histórico."], [7, "La historia de la filosofía puede entenderse 2 como un constante enfrentamiento entre idealismo y materialismo."], [8, "Escuela filosófica que tiene su origen en el siglo XIX con el pensamiento de Marx y Engels."], [8, "El marxismo es un discurso de carácter materialista que entiende que es la realidad material, lo que se halla detrás de las formas de pensar, en contraposición al discurso idealista."], [8, "En ese sentido, el marxismo desarrolla una concepción materialista de la historia, en la que ésta es entendida como fruto del constante enfrentamiento entre clases sociales."], [8, "El marxismo posee una dimensión práctica, política, pues defiende que la filosofía no es solo un instrumento de análisis teórico, sino también de intervención sobre la realidad para transformarla."], [8, "A lo largo del siglo XX, el marxismo ha conocido múltiples desarrollos, en ocasiones en vinculación directa con acontecimientos políticos, como la Revolución Rusa, en la que destacan teóricos y políticos como Lenin o Trotski."], [8, "El marxismo se ha asociado a lo largo del s."], [8, "XX con otros discursos, como el psicoanálisis (Reich, Marcuse), el existencialismo (Sartre) o el estructuralismo (Althusser)."]];
+const COL=["#ff7a45","#ffb000","#14b8a6","#8b7cff","#3b82f6","#22c55e","#e8559b","#a855f7","#ef4444"];
+const OPC=["#4f5bff","#1fbf72","#ffb000","#ff4d6d"];
+SCH.forEach((s,i)=>{s.q2=Q2[i];s.c=COL[i]});
+FR.push(...FR2);REL.push(...REL2);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const VF=["Verdadero","Falso"];
+const de=i=>([0,3].includes(i)?"de la ":"del ")+SCH[i].n.toLowerCase();
+let R0=Math.random;const rnd=n=>Math.floor(R0()*n);
+function seeded(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function withSeed(seed,f){const old=R0;R0=seeded(seed);try{return f()}finally{R0=old}}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+const shufR=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const STOP=new Set("como para sobre desde entre fuente principal conocimiento realidad base fundamento independiente experiencia".split(" "));
+const kw=t=>norm(t).replace(/\(.*?\)/g," ").split(/[^a-z0-9ñ]+/).filter(w=>w.length>3&&!STOP.has(w));
+const SKW=SCH.map(s=>new Set(s.con.flatMap(kw).concat(s.kx,s.au.flatMap(kw))));
+const conflict=(c,j)=>kw(c).some(w=>SKW[j].has(w));
+
+let name="",cur=null,qs=[],fallos=new Map();
+function mk(q,s){return q[0]==="v"?{v:1,p:q[1],o:VF,a:q[3]?0:1,w:q[4],s}:{p:q[1],o:q[2],a:q[3],w:q[4],s}}
+function mkShuf(o){if(o.v)return o;const idx=shufR(o.o.map((_,i)=>i));return {...o,o:idx.map(i=>o.o[i]),a:idx.indexOf(o.a)}}
+function schoolOpts(s,excl){const pool=shuffle(RIV[s].concat(SCH.map((_,i)=>i))).filter((j,k,a)=>j!==s&&!excl.includes(j)&&a.indexOf(j)===k);return shufR([s,...pool.slice(0,3)])}
+function genFrase(i){const f=FR[i],o=schoolOpts(f[0],f[2]);return {p:"¿A qué escuela pertenece esta idea?\n"+f[1],o:o.map(j=>SCH[j].n),a:o.indexOf(f[0]),w:`Es ${de(f[0])}.`,s:f[0]}}
+function genConcept(s,c){const ex=SCH.map((_,j)=>j).filter(j=>j!==s&&conflict(c,j));const o=schoolOpts(s,ex);return {p:`«${c}» es un concepto de la lista...`,o:o.map(j=>"…"+de(j)),a:o.indexOf(s),w:`«${c}» aparece en los conceptos ${de(s)}.`,s}}
+function genAutor(s,a){const ex=SCH.map((_,j)=>j).filter(j=>j!==s&&(SCH[j].au.includes(a)||(["Marx","Engels"].includes(a)&&(j===6||j===8))));const o=schoolOpts(s,ex);return {p:`¿Con qué escuela relacionas a ${a}?`,o:o.map(j=>SCH[j].n),a:o.indexOf(s),w:`${a} aparece en los apuntes ${de(s)}.`,s}}
+function whichConcept(s){const c=SCH[s].con[rnd(10)];const others=shuffle(SCH.map((_,j)=>j).filter(j=>j!==s)).flatMap(j=>shuffle(SCH[j].con).filter(x=>!conflict(x,s)).slice(0,1)).slice(0,3);const o=shufR([c,...others]);return {p:`¿Cuál de estos conceptos es ${de(s)}?`,o,a:o.indexOf(c),w:`«${c}» aparece en los conceptos ${de(s)}.`,s}}
+function whichAutor(s){const a=SCH[s].au[rnd(SCH[s].au.length)];const others=shuffle(SCH.map((_,j)=>j).filter(j=>j!==s&&!(j===6&&s===8)&&!(j===8&&s===6))).map(j=>SCH[j].au[rnd(SCH[j].au.length)]).filter(x=>!SCH[s].au.includes(x)).slice(0,3);const o=shufR([a,...others]);return {p:`¿Qué autor aparece en los apuntes ${de(s)}?`,o,a:o.indexOf(a),w:`${a} aparece en los apuntes ${de(s)}.`,s}}
+function vfConcept(s){const c=SCH[s].con[rnd(10)];if(rnd(2))return {v:1,p:`«${c}» es un concepto ${de(s)}.`,o:VF,a:0,w:`Sí: está en la lista ${de(s)}.`,s};const cand=SCH.map((_,j)=>j).filter(j=>j!==s&&!conflict(c,j));const j=cand[rnd(cand.length)];return {v:1,p:`«${c}» es un concepto ${de(j)}.`,o:VF,a:1,w:`Es ${de(s)}, no ${de(j)}.`,s}}
+const ev1=[0,1,2,3],ev2=[4,5,6,7,8];
+function uniq(a){const seen=new Set();return a.filter(q=>!seen.has(q.p)&&seen.add(q.p))}
+const frIdx=(v)=>FR.map((f,i)=>i).filter(i=>FR.filter((g,k)=>k<i&&g[0]===FR[i][0]).length%3===v);
+
+const T={
+ fr:(v)=>({t:`¿Qué escuela es? · versión ${v+1}`,f:()=>shufR(frIdx(v).map(genFrase))}),
+ co:(v)=>({t:`Conceptos y autores · versión ${v+1}`,f:()=>withSeed(101+v,()=>{const q=[];SCH.forEach((s,i)=>{s.con.forEach((c,k)=>{if(k%3===v)q.push(genConcept(i,c))})});const a=SCH.flatMap((s,i)=>s.au.filter((_,k)=>k%3===v).slice(0,1).map(x=>genAutor(i,x)));return shufR(uniq(shuffle(q).slice(0,16).concat(a)).slice(0,22))})}),
+ re:(v)=>({t:`Relaciona escuelas · versión ${v+1}`,f:()=>shufR(REL.filter((_,i)=>i%3===v).map(q=>mkShuf(mk(q,-1))))}),
+ th:(s,v)=>({t:`${SCH[s].n} · versión ${v+1}`,f:()=>v===0?shufR(SCH[s].q.map(q=>mkShuf(mk(q,s)))):v===1?shufR(SCH[s].q2.map(q=>mkShuf(mk(q,s)))):(()=>{const out=[],seen=new Set();FR.map((f,i)=>i).filter(i=>FR[i][0]===s).sort(()=>Math.random()-.5).slice(0,2).map(genFrase).forEach(q=>{seen.add(q.p);out.push(q)});const G=[whichConcept,whichConcept,whichAutor,vfConcept,s2=>genConcept(s2,SCH[s2].con[rnd(10)])];let g=0;while(out.length<10&&g<200){const q=G[g%G.length](s);g++;if(!seen.has(q.p)){seen.add(q.p);out.push(q)}}return shufR(out)})()}),
+ mx:(v)=>({t:`Mix final · versión ${v+1}`,f:()=>withSeed(301+v,()=>shufR(uniq([...[...ev1,...ev2].flatMap(s=>shuffle(SCH[s].q.concat(SCH[s].q2)).slice(0,1).map(q=>mkShuf(mk(q,s)))),...shuffle(ev1).slice(0,1).concat(shuffle(ev2).slice(0,1)).map(s=>mkShuf(mk(SCH[s].q2[rnd(10)],s))),...shuffle(FR.map((f,i)=>i).filter(i=>ev1.includes(FR[i][0]))).slice(0,4).concat(shuffle(FR.map((f,i)=>i).filter(i=>ev2.includes(FR[i][0]))).slice(0,4)).map(genFrase),...[...shuffle(ev1).slice(0,3),...shuffle(ev2).slice(0,3)].map(s=>genConcept(s,SCH[s].con[rnd(10)])),...shuffle(REL).slice(0,6).map(q=>mkShuf(mk(q,-1)))]).slice(0,30)))}),
+ me:(e,v)=>({t:`Mix ${e}ª evaluación · versión ${v+1}`,f:()=>withSeed(500+e*10+v,()=>{const L=e===1?ev1:ev2;return shufR(uniq([...L.flatMap(s=>shuffle(SCH[s].q.concat(SCH[s].q2)).slice(0,e===1?4:3).map(q=>mkShuf(mk(q,s)))),...shuffle(FR.map((f,i)=>i).filter(i=>L.includes(FR[i][0]))).slice(0,6).map(genFrase),...L.map(s=>genConcept(s,SCH[s].con[rnd(10)]))]))})}),
+ er:()=>({t:"Test de mis fallos",f:()=>shufR([...fallos.values()])})
+};
+const vbtn=(key,n=3,extra="")=>Array.from({length:n},(_,v)=>`<button data-t="${key}:${v}">V${v+1}${extra?`<small>${extra}</small>`:""}</button>`).join("");
+const vb=(key,n=3,lab="Versión")=>`<div class="vers">${Array.from({length:n},(_,v)=>`<button data-t="${key}:${v}">${lab} ${v+1}</button>`).join("")}</div>`;
+function drawGrid(){
+  $("g1").innerHTML=[["fr","¿Qué escuela es?","Frases de la teoría: elige la escuela","#4f5bff"],["co","Conceptos y autores","¿De qué escuela es este concepto o autor?","#14b8a6"],["re","Relaciona escuelas","Parecidos, diferencias e influencias","#a855f7"]]
+   .map(([k,t,d,c])=>`<div class="t" style="--c:${c}"><h3>${t}</h3><b>${d}</b>${vb(k)}</div>`).join("");
+  $("g2").innerHTML=`<button class="t full" style="--c:#ff4d6d" id="gocmp"><h3>Compara: 2 columnas</h3><span>Cada vez 2 escuelas distintas; no se repiten hasta que salgan todas</span><span id="cmpinfo"></span></button>`;
+  $("g3").innerHTML=SCH.map((s,i)=>`<div class="t" style="--c:${s.c}"><h3>${s.n}</h3><b>${s.ev}ª evaluación · 10 preguntas</b>${vb("th"+i)}</div>`).join("");
+  $("g4").innerHTML=`<div class="t" style="--c:#ffb000"><h3>Mix final</h3><b>30 preguntas de todo: 1ª y 2ª evaluación</b>${vb("mx")}</div>
+   <div class="t" style="--c:#14b8a6"><h3>Mix 1ª evaluación</h3><b>Sofística, Epicureísmo, Estoicismo, Escolástica</b>${vb("m1")}</div>
+   <div class="t" style="--c:#8b7cff"><h3>Mix 2ª evaluación</h3><b>Racionalismo, Empirismo, Materialismo, Idealismo, Marxismo</b>${vb("m2")}</div>
+   <button class="t full" style="--c:#ef4444" data-t="er:0"><h3>Test de mis fallos</h3><span id="nerr">Solo lo que has fallado y aún no has acertado</span></button>`;
+  document.querySelectorAll("#home [data-t]").forEach(b=>b.onclick=()=>start(b.dataset.t));
+  $("gocmp").onclick=startCmp;updErr();
+}
+function getTest(id){const [k,v]=id.split(":");const n=+v;
+  if(k==="fr")return T.fr(n);if(k==="co")return T.co(n);if(k==="re")return T.re(n);if(k==="mx")return T.mx(n);if(k==="m1")return T.me(1,n);if(k==="m2")return T.me(2,n);if(k==="er")return T.er();
+  if(k.startsWith("th"))return T.th(+k.slice(2),n)}
+function show(id){["home","quiz","res","cmpv","apv","stats"].forEach(v=>$(v).style.display=v===id?"block":"none");scrollTo(0,0)}
+function home(){show("home");drawHist();cmpInfo()}
+function needLogin(){if(name)return false;scrollTo(0,0);const m=$("msg");if(m){m.textContent="Primero entra con tu usuario y contraseña.";$("nm").focus()}return true}
+
+function start(id){
+  if(needLogin())return;
+  const t=getTest(id);cur={t:t.t,id};qs=t.f();
+  if(!qs.length){$("hist").textContent="No tienes fallos pendientes. ¡Genial!";$("hist").scrollIntoView();return}
+  show("quiz");const z=$("quiz");
+  z.innerHTML=`<div class="top"><h2>${esc(cur.t)}</h2><span class="nota" id="pn">0 / ${qs.length}</span><div class="prog"><i id="pb"></i></div></div>`
+   +qs.map((q,k)=>`<div class="q"><span class="n">${k+1} · ${q.v?"Verdadero o falso":"Elige la correcta"}</span><p>${esc(q.p)}</p><div class="ops">`
+     +q.o.map((o,j)=>`<label class="op"><input type="radio" name="q${k}" value="${j}"><span class="l" style="background:${q.v?(j?"#ff4d6d":"#1fbf72"):OPC[j%4]}">${q.v?(j?"F":"V"):"ABCD"[j]}</span><span>${esc(o)}</span></label>`).join("")+`</div></div>`).join("")
+   +`<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="pri" id="fin">Corregir</button><button id="back">Volver sin guardar</button></div>`;
+  z.querySelectorAll("input").forEach(r=>r.onchange=()=>{const n=z.querySelectorAll("input:checked").length;$("pn").textContent=n+" / "+qs.length;$("pb").style.width=(n*100/qs.length)+"%"});
+  $("fin").onclick=finish;$("back").onclick=home;
+}
+function detalle(items){const d={};items.forEach(({q,good})=>{if(q.s<0)return;const k=SCH[q.s].n;d[k]=d[k]||{a:0,t:0};d[k].t++;if(good)d[k].a++});return d}
+function finish(){
+  const z=$("quiz");let ok=[],ko=[];
+  qs.forEach((q,k)=>{const c=z.querySelector(`input[name=q${k}]:checked`);const r=c?+c.value:-1;(r===q.a?ok:ko).push({q,r,k})});
+  save(cur.t,ok.length,qs.length,detalle([...ok.map(x=>({q:x.q,good:1})),...ko.map(x=>({q:x.q,good:0}))]));
+  syncFallos(ok.map(x=>x.q),ko.map(x=>x.q));
+  show("res");const R=$("res"),pct=Math.round(ok.length*100/qs.length);
+  const card=(x,good)=>`<div class="r ${good?"ok":"ko"}"><p>${x.k+1}. ${esc(x.q.p)}</p>`
+    +(good?`<div class="a">✓ ${esc(x.q.o[x.q.a])}</div>`:`<div class="a">Tu respuesta: <b>${x.r<0?"(sin contestar)":esc(x.q.o[x.r])}</b></div><div class="a">Correcta: <b>${esc(x.q.o[x.q.a])}</b></div>`)
+    +`<div class="why">${esc(x.q.w)}</div><details class="ext"><summary>Ver explicación completa</summary>${explain(x)}</details></div>`;
+  const msg=pct>=90?"¡Increíble! Lo dominas.":pct>=70?"¡Muy bien! Ya casi lo tienes.":pct>=50?"Vas por buen camino: repasa los fallos.":"Tranquila, repasa los esquemas y vuelve a intentarlo.";
+  R.innerHTML=`<div class="top"><h2>${esc(cur.t)}</h2></div><div class="score"><div class="ring" style="--p:${pct}"><div>${ok.length}/${qs.length}</div></div><div><h3 style="font-size:26px">${msg}</h3><div class="nota">${esc(name)} · nota ${(ok.length*10/qs.length).toFixed(1)}</div></div></div>
+   <div class="tabs"><button aria-pressed="true" id="tk">Fallos (${ko.length})</button><button aria-pressed="false" id="tg">Aciertos (${ok.length})</button></div>
+   <div id="lk">${ko.map(x=>card(x,false)).join("")||'<p class="nota">¡Ningún fallo!</p>'}</div>
+   <div id="lg" style="display:none">${ok.map(x=>card(x,true)).join("")||'<p class="nota">Ningún acierto todavía.</p>'}</div>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="pri" id="again">Repetir desde cero</button><button id="home2">Volver al inicio</button></div>`;
+  const tab=k=>{$("lk").style.display=k?"none":"";$("lg").style.display=k?"":"none";$("tk").setAttribute("aria-pressed",!k);$("tg").setAttribute("aria-pressed",!!k)};
+  $("tk").onclick=()=>tab(0);$("tg").onclick=()=>tab(1);$("again").onclick=()=>start(cur.id);$("home2").onclick=home;
+}
+
+// explicación
+const STW=new Set("para como entre sobre desde hasta segun según tambien también este esta estos estas pero porque cuando donde todo toda todos todas otro otra otros otras cual cuál que qué una unos unas los las del por con sin sus fue fueron era eran ser son esto eso esa ese cada solo sólo muy más mas tiene tienen escuela concepto lista aparece apuntes verdadero falso".split(" "));
+const toks=t=>norm(t).split(/[^a-z0-9ñ]+/).filter(w=>w.length>3&&!STW.has(w));
+const TT=TEMA.map(x=>new Set(toks(x[1])));
+function refs(q){const w=toks(q.p+" "+q.o[q.a]+" "+q.w);const sc=TT.map((S,i)=>[w.reduce((n,x)=>n+(S.has(x)?1:0),0)+(q.s>=0&&TEMA[i][0]===q.s?1.5:0),i]).sort((a,b)=>b[0]-a[0]);return sc.filter((x,j)=>x[0]>=2.5&&(j===0||x[0]>=sc[0][0]*0.8)).slice(0,2).map(x=>x[1]).sort((a,b)=>a-b).map(i=>TEMA[i])}
+const GL=GLOS.slice().sort((a,b)=>b[0].length-a[0].length);
+const GRX=new RegExp("(^|[^\\p{L}])("+GL.map(g=>g[0]).join("|")+")(?![\\p{L}])","giu");
+function gloss(html,found){return html.replace(/(<[^>]+>)|([^<]+)/g,(m,tag,txt)=>tag?tag:txt.replace(GRX,(mm,pre,w)=>{const k=GL.find(g=>g[0].toLowerCase()===w.toLowerCase());if(!k)return mm;found.add(k[0]);return `${pre}<span class="gw">${w}<sup>*</sup></span>`}))}
+function explain(x){const q=x.q,ok=q.o[q.a],r=x.r;let h=`<p><b>Respuesta correcta: ${esc(ok)}.</b> ${esc(q.w)}</p>`;
+  if(q.s>=0)h+=`<p>Escuela: <b>${SCH[q.s].n}</b> (${SCH[q.s].ev}ª evaluación).</p>`;
+  if(r>=0&&r!==q.a)h+=q.v?`<p>Has marcado <b>${esc(q.o[r])}</b>, pero la afirmación es <b>${q.a===0?"verdadera":"falsa"}</b>.</p>`:`<p>Has elegido <b>«${esc(q.o[r])}»</b>. Es una opción trampa: suele cambiar una escuela, un autor, un siglo o una palabra clave.</p>`;else if(r<0)h+=`<p>La dejaste sin contestar.</p>`;
+  const Rf=refs(q);if(Rf.length)h+=`<div class="cita"><b>En tus apuntes pone (${Rf.map(t=>SCH[t[0]].n).filter((v,i,a)=>a.indexOf(v)===i).join(", ")}):</b>${Rf.map(t=>`<p>«${esc(t[1])}»</p>`).join("")}</div>`;
+  const F=new Set();h=gloss(h,F);if(F.size)h+=`<div class="glos"><b>* Palabras difíciles</b>${[...F].map(w=>`<p><b>${w}:</b> ${GL.find(g=>g[0]===w)[1]}</p>`).join("")}</div>`;return h}
+
+// comparar con rotación
+let CP=null,CMPH=[];
+async function loadCmpHist(){CMPH=[];if(!sb||!name)return;const{data}=await sb.from("pau_resultados").select("detalle,creado").eq("test","Compara: 2 columnas").order("creado",{ascending:true});CMPH=(data||[]).map(r=>Object.keys(r.detalle||{}).map(n=>SCH.findIndex(s=>s.n===n)).filter(i=>i>=0)).filter(p=>p.length===2)}
+function roundState(){let used=new Set();const done=new Set();CMPH.forEach(p=>{p.forEach(i=>used.add(i));done.add(p.slice().sort().join("-"));if(used.size>=9)used=new Set()});return {used,done}}
+function feasible(a,b){return SCH[a].con.filter(c=>!conflict(c,b)).length>=5&&SCH[b].con.filter(c=>!conflict(c,a)).length>=5}
+function choosePair(){const {used,done}=roundState();const free=SCH.map((_,i)=>i).filter(i=>!used.has(i));let cands=[];
+  const all=SCH.map((_,i)=>i);
+  if(free.length>=2){for(const a of free)for(const b of free)if(a<b&&feasible(a,b))cands.push([a,b])}
+  if(!cands.length&&free.length){for(const a of free)for(const b of all)if(a!==b&&feasible(a,b))cands.push([a,b])}
+  if(!cands.length){for(const a of all)for(const b of all)if(a<b&&feasible(a,b))cands.push([a,b])}
+  const fresh=cands.filter(p=>!done.has(p.slice().sort().join("-")));const L=fresh.length?fresh:cands;return L[Math.floor(Math.random()*L.length)]}
+function cmpInfo(){const el=$("cmpinfo");if(!el)return;if(!name){el.textContent="";return}loadCmpHist().then(()=>{const {used}=roundState();el.textContent=`Esta ronda: ${used.size}/9 escuelas comparadas`})}
+async function startCmp(){
+  if(needLogin())return;await loadCmpHist();const [a,b]=choosePair();
+  const ca=shufR(SCH[a].con.filter(c=>!conflict(c,b))).slice(0,5),cb=shufR(SCH[b].con.filter(c=>!conflict(c,a))).slice(0,5);
+  CP={a,b,items:shufR([...ca.map(c=>({c,s:a})),...cb.map(c=>({c,s:b}))])};CP.pick=CP.items.map(()=>null);show("cmpv");drawCmp(false);
+}
+function drawCmp(done){
+  const V=$("cmpv"),opts=`<option value="">Elige la escuela…</option>`+SCH.map((s,i)=>`<option value="${i}">${s.n}</option>`).join("");
+  V.innerHTML=`<div class="top"><h2>Compara: 2 columnas</h2><button id="cback">Volver</button></div>
+  <p>Estos 10 conceptos son de <b>2 escuelas distintas</b>. Pulsa <b>A</b> o <b>B</b> en cada uno (5 y 5) y elige el nombre de cada columna.</p>
+  <div class="cmp">${[0,1].map(k=>`<div class="col"><b class="h" style="background:${k?"var(--ko)":"var(--pri)"}">Columna ${k?"B":"A"}</b><select id="sel${k}" ${done?"disabled":""}>${opts}</select><div class="colist" id="cl${k}"></div></div>`).join("")}</div>
+  <div class="chips">${CP.items.map((it,i)=>`<div class="chip" id="ch${i}"><span>${esc(it.c)}</span><span class="b"><button data-i="${i}" data-k="0" aria-pressed="${CP.pick[i]===0}" ${done?"disabled":""}>A</button><button data-i="${i}" data-k="1" aria-pressed="${CP.pick[i]===1}" ${done?"disabled":""}>B</button></span></div>`).join("")}</div>
+  <div id="cres"></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">${done?`<button class="pri" id="cnew">Otro ejercicio</button><button id="chome">Volver al inicio</button>`:`<button class="pri" id="cfin">Corregir</button>`}</div>`;
+  if(CP.sel){$("sel0").value=CP.sel[0];$("sel1").value=CP.sel[1]}
+  const upd=()=>{[0,1].forEach(k=>{$("cl"+k).innerHTML=CP.items.map((it,i)=>CP.pick[i]===k?`<div>${esc(it.c)}</div>`:"").join("")||'<span class="nota">Vacía</span>'})};upd();
+  V.querySelectorAll(".chip .b button").forEach(b=>b.onclick=()=>{CP.pick[+b.dataset.i]=+b.dataset.k;b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));upd()});
+  $("cback").onclick=home;
+  if(done){$("cnew").onclick=startCmp;$("chome").onclick=home;return}
+  $("cfin").onclick=()=>{
+    const s0=$("sel0").value,s1=$("sel1").value;CP.sel=[s0,s1];
+    const n0=CP.pick.filter(p=>p===0).length,n1=CP.pick.filter(p=>p===1).length;
+    if(CP.pick.includes(null)||s0===""||s1===""){$("cres").innerHTML=`<p class="msg">Coloca los 10 conceptos y elige el nombre de las 2 escuelas antes de corregir.</p>`;return}
+    if(n0!==5||n1!==5){$("cres").innerHTML=`<p class="msg">Cada columna tiene que tener exactamente 5 conceptos (ahora: A ${n0}, B ${n1}).</p>`;return}
+    const colS=[0,1].map(k=>{const c={};CP.items.forEach((it,i)=>{if(CP.pick[i]===k)c[it.s]=(c[it.s]||0)+1});return +Object.entries(c).sort((a,b)=>b[1]-a[1])[0][0]});
+    const mapS=colS[0]!==colS[1]?colS:[CP.a,CP.b];
+    let good=0;const bad=[];CP.items.forEach((it,i)=>{if(mapS[CP.pick[i]]===it.s)good++;else bad.push(it)});
+    const nameOk=[+s0===mapS[0],+s1===mapS[1]],tot=good+nameOk.filter(Boolean).length;
+    drawCmp(true);CP.items.forEach((it,i)=>$("ch"+i).classList.add(mapS[CP.pick[i]]===it.s?"good":"bad"));
+    $("cres").innerHTML=`<div class="score"><div class="ring" style="--p:${Math.round(tot*100/12)}"><div>${tot}/12</div></div><div><b>${good}/10</b> conceptos bien colocados<br><b>${nameOk.filter(Boolean).length}/2</b> nombres de escuela</div></div>
+     <div class="msg"><b>Solución</b><br><b>${SCH[CP.a].n}</b> (${SCH[CP.a].ev}ª eva): ${CP.items.filter(x=>x.s===CP.a).map(x=>esc(x.c)).join(", ")}<br><b>${SCH[CP.b].n}</b> (${SCH[CP.b].ev}ª eva): ${CP.items.filter(x=>x.s===CP.b).map(x=>esc(x.c)).join(", ")}</div>
+     ${nameOk.every(Boolean)?"":`<p class="nota">Has puesto: A = ${s0!==""?SCH[+s0].n:"—"}, B = ${s1!==""?SCH[+s1].n:"—"}. Correcto: A = ${SCH[mapS[0]].n}, B = ${SCH[mapS[1]].n}.</p>`}`;
+    const det={};[CP.a,CP.b].forEach(s=>det[SCH[s].n]={a:0,t:0});CP.items.forEach((it,i)=>{const d=det[SCH[it.s].n];d.t++;if(mapS[CP.pick[i]]===it.s)d.a++});
+    save("Compara: 2 columnas",tot,12,det);
+    syncFallos(CP.items.filter(it=>!bad.includes(it)).map(it=>genConcept(it.s,it.c)),bad.map(it=>genConcept(it.s,it.c)));
+  };
+}
+
+// esquemas
+const PAL=["#FBE38E","#BFE6EC","#DCEFC8","#FBD1B8","#F9CDE5","#C9D5FA","#E1D4F7","#F7B9BE","#BFE3C9","#F5E3CC"];
+function showAp(k=0){
+  show("apv");const s=SCH[k];
+  const boxes=s.res.map(x=>({h:"",b:x})).concat([{h:"Autores",b:s.au.join(", ")},{h:"Conceptos clave",b:s.con.join(" · ")}]);
+  const half=Math.ceil(boxes.length/2),card=(x,j)=>`<div class="mc" style="background:${PAL[j%10]}"><span class="k">${j+1}</span>${x.h?`<h4>${x.h}</h4>`:""}${x.b}</div>`;
+  $("apv").innerHTML=`<div class="top"><h2>Esquemas de cada escuela</h2><button id="aback">Volver</button></div>
+  <div class="mtabs">${SCH.map((x,j)=>`<button data-k="${j}" style="--c:${x.c}" aria-pressed="${j===k}">${x.n}</button>`).join("")}</div>
+  <div class="mm"><div class="mcol">${boxes.slice(0,half).map(card).join("")}</div>
+  <div class="mcen" style="--c:${s.c}"><span class="big">${s.ev}ª EVALUACIÓN</span><h3>${s.n}</h3><p>${s.au.slice(0,4).join(" · ")}</p></div>
+  <div class="mcol">${boxes.slice(half).map((x,j)=>card(x,j+half)).join("")}</div></div>`;
+  $("apv").querySelectorAll(".mtabs button").forEach(b=>b.onclick=()=>showAp(+b.dataset.k));$("aback").onclick=home;
+}
+$("openap").onclick=()=>showAp(0);
+
+// cuentas
+const mail=u=>u+"@repaso-tema4.app";
+function remember(){try{localStorage.setItem("pauKeep",$("keep").checked?"1":"0");sessionStorage.setItem("pauTab","1")}catch(e){}}
+async function restore(){if(!sb)return;try{const{data}=await sb.auth.getSession();const ses=data&&data.session;if(!ses)return;let keep="0",tab=null;try{keep=localStorage.getItem("pauKeep");tab=sessionStorage.getItem("pauTab")}catch(e){}if(keep!=="1"&&!tab){await sb.auth.signOut();return}name=(ses.user.email||"").split("@")[0];drawWho();drawHist();cmpInfo()}catch(e){}}
+function drawWho(msg){
+  if(name){$("who").innerHTML=`<span class="chipu">Hola, ${esc(name)}</span><button id="out">Cerrar sesión</button>`;$("out").onclick=async()=>{try{await sb.auth.signOut()}catch(e){}name="";fallos=new Map();updErr();drawWho();drawHist();cmpInfo()};return}
+  $("who").innerHTML=`<input type="text" id="nm" placeholder="Usuario" maxlength="24" autocomplete="username" aria-label="Usuario"><input type="password" id="pw" placeholder="Contraseña" maxlength="60" autocomplete="current-password" aria-label="Contraseña"><button class="sunb" id="ok">Entrar</button><button id="reg">Registrarse</button><label class="keep"><input type="checkbox" id="keep" checked> Mantener la sesión iniciada</label><div id="msg" style="flex-basis:100%;font-size:14px;font-weight:700">${esc(msg||"Es tu misma cuenta de Repaso de Filosofía. Si no tienes, regístrate.")}</div>`;
+  const say=t=>$("msg").textContent=t;
+  const read=()=>{const u=$("nm").value.trim().toLowerCase(),p=$("pw").value;if(!sb){say("No se pudo conectar con la base de datos.");return null}if(!/^[a-z0-9_.-]{3,24}$/.test(u)){say("Usuario de 3 a 24 caracteres: letras, números, punto, guion o _.");return null}if(p.length<6){say("La contraseña debe tener al menos 6 caracteres.");return null}return[u,p]};
+  $("ok").onclick=async()=>{const r=read();if(!r)return;say("Entrando…");const{error}=await sb.auth.signInWithPassword({email:mail(r[0]),password:r[1]});if(error){say("Usuario o contraseña incorrectos.");return}remember();name=r[0];drawWho();drawHist();cmpInfo()};
+  $("reg").onclick=async()=>{const r=read();if(!r)return;say("Creando cuenta…");const{data,error}=await sb.auth.signUp({email:mail(r[0]),password:r[1],options:{data:{usuario:r[0]}}});
+    if(error){say(/registered|exists/i.test(error.message)?"Ese usuario ya existe. Elige otro o pulsa «Entrar».":"No se pudo registrar: "+error.message);return}
+    if(data.user&&data.user.identities&&data.user.identities.length===0){say("Ese usuario ya existe. Elige otro o pulsa «Entrar».");return}
+    if(!data.session){say("Cuenta creada, pero falta desactivar «Confirm email» en Supabase.");return}
+    remember();name=r[0];drawWho();drawHist();cmpInfo()};
+  $("pw").onkeydown=e=>{if(e.key==="Enter")$("ok").click()};
+}
+
+// datos
+async function save(test,ok,total,det){if(!sb||!name)return;const{error}=await sb.from("pau_resultados").insert({usuario:name,test,aciertos:ok,total,detalle:det});if(error)console.log(error.message)}
+function updErr(){const n=$("nerr"),k=fallos.size;if(n)n.textContent=k?(k===1?"Tienes 1 pregunta fallada pendiente.":`Tienes ${k} preguntas falladas pendientes.`):"Solo lo que has fallado y aún no has acertado."}
+async function loadFallos(){fallos=new Map();if(sb&&name){const{data}=await sb.from("pau_fallos").select("pregunta,q");(data||[]).forEach(r=>{if(r.q&&r.q.o)fallos.set(r.pregunta,r.q)})}updErr()}
+async function syncFallos(good,bad){bad.forEach(q=>fallos.set(q.p,q));good.forEach(q=>fallos.delete(q.p));updErr();if(!sb||!name)return;
+  try{if(bad.length){await sb.from("pau_fallos_log").insert(bad.map(q=>({pregunta:q.p,escuela:q.s>=0?SCH[q.s].n:null})));await sb.from("pau_fallos").upsert(bad.map(q=>({pregunta:q.p,q})),{onConflict:"user_id,pregunta"})}for(const q of good)await sb.from("pau_fallos").delete().eq("pregunta",q.p)}catch(e){}}
+async function drawHist(){loadFallos();const H=$("hist");if(!name){H.textContent="Entra con tu usuario para ver tu historial.";return}
+  H.textContent="Cargando…";const{data,error}=await sb.from("pau_resultados").select("test,aciertos,total,creado").order("creado",{ascending:false}).limit(40);
+  if(error){H.textContent="No se pudo cargar el historial.";return}if(!data.length){H.textContent="Todavía no tienes intentos guardados.";return}
+  H.innerHTML=`<table><thead><tr><th>Test</th><th>Aciertos</th><th>Nota</th><th>Fecha</th></tr></thead><tbody>${data.map(r=>`<tr><td>${esc(r.test)}</td><td>${+r.aciertos}/${+r.total}</td><td>${(r.aciertos*10/r.total).toFixed(1)}</td><td>${esc(new Date(r.creado).toLocaleString("es-ES"))}</td></tr>`).join("")}</tbody></table>`}
+
+// estadística
+async function showStats(){
+  if(needLogin())return;show("stats");const S=$("stats");
+  S.innerHTML=`<div class="top"><h2>Mi estadística y podio</h2><button id="sback">Volver</button></div><p class="nota">Cargando…</p>`;$("sback").onclick=home;
+  const [r1,r2,r3]=await Promise.all([sb.from("pau_resultados").select("test,aciertos,total,detalle,creado").order("creado",{ascending:true}),sb.from("pau_fallos_log").select("pregunta,escuela"),sb.rpc("ranking_pau")]);
+  const R=r1.data||[],L=r2.data||[],K=r3.data||[];
+  const tA=R.reduce((n,r)=>n+r.aciertos,0),tT=R.reduce((n,r)=>n+r.total,0),pct=tT?Math.round(tA*100/tT):0;
+  const last=R.slice(-5),lt=last.reduce((n,r)=>n+r.total,0),lp=lt?Math.round(last.reduce((n,r)=>n+r.aciertos,0)*100/lt):0;
+  const sec={};SCH.forEach(s=>sec[s.n]={a:0,t:0});R.forEach(r=>Object.entries(r.detalle||{}).forEach(([k,v])=>{if(sec[k]){sec[k].a+=v.a;sec[k].t+=v.t}}));
+  const ev=[1,2].map(e=>{let a=0,t=0;SCH.filter(s=>s.ev===e).forEach(s=>{a+=sec[s.n].a;t+=sec[s.n].t});return t?Math.round(a*100/t):null});
+  const cnt={};L.forEach(x=>cnt[x.pregunta]=(cnt[x.pregunta]||0)+1);const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  const done=SCH.filter(s=>sec[s.n].t),weak=done.slice().sort((a,b)=>sec[a.n].a/sec[a.n].t-sec[b.n].a/sec[b.n].t)[0],notDone=SCH.filter(s=>!sec[s.n].t).map(s=>s.n);
+  let verdict=!R.length?"Aún no has hecho ningún test. ¡Empieza por el Ejercicio 1!":lp>=85?"¡Vas genial de cara a la PAU! Repasa tus fallos para afinar.":lp>=70?"Vas bien. Refuerza las escuelas más flojas y el Test de mis fallos.":lp>=50?"Vas a medias: repasa los esquemas y repite la teoría de las escuelas flojas.":"Todavía te queda: empieza por los esquemas y la teoría de cada escuela.";
+  if(weak)verdict+=` Tu escuela más floja: ${weak.n}.`;if(ev[0]!==null&&ev[1]!==null&&Math.abs(ev[0]-ev[1])>=10)verdict+=` Llevas peor la ${ev[0]<ev[1]?"1ª":"2ª"} evaluación.`;if(notDone.length)verdict+=` Aún no has practicado: ${notDone.join(", ")}.`;
+  const rank=K.map(x=>({u:x.usuario,p:x.total?Math.round(x.aciertos*100/x.total):0,n:+x.tests})).sort((a,b)=>b.p-a.p||b.n-a.n);
+  const pod=[rank[1],rank[0],rank[2]],cls=["p2","p1","p3"],pos=[2,1,3];
+  S.innerHTML=`<div class="top"><h2>Mi estadística y podio</h2><button id="sback">Volver</button></div>
+  <div class="sg" style="margin-top:16px"><section class="box"><h3>Tu estadística, ${esc(name)}</h3>
+   <div class="kp"><div><b>${pct}%</b><span>aciertos en total</span></div><div><b>${lp}%</b><span>últimos 5 tests</span></div><div><b>${R.length}</b><span>tests hechos</span></div><div><b>${tT-tA}</b><span>fallos registrados</span></div><div><b>${fallos.size}</b><span>fallos pendientes</span></div><div><b>${ev[0]??"—"}${ev[0]!==null?"%":""}</b><span>1ª evaluación</span></div><div><b>${ev[1]??"—"}${ev[1]!==null?"%":""}</b><span>2ª evaluación</span></div></div>
+   <div class="msg">${esc(verdict)}</div><h4 style="margin:14px 0 4px">Por escuelas</h4>
+   ${SCH.map(s=>{const x=sec[s.n],p=x.t?Math.round(x.a*100/x.t):0;return `<div class="bar" style="--c:${s.c}"><span>${s.n} <small class="nota">${s.ev}ª</small></span><i><em style="width:${p}%"></em></i><span>${x.t?p+"%":"—"}</span></div>`}).join("")}
+   <h4 style="margin:14px 0 4px">Lo que más has fallado</h4>${top.length?`<ol class="topf">${top.map(([q,n])=>`<li>${esc(q)} <b>(${n} ${n>1?"veces":"vez"})</b></li>`).join("")}</ol>`:'<p class="nota">Todavía no hay fallos registrados.</p>'}
+  </section><section class="box"><h3>Podio</h3>
+   ${rank.length?`<div class="podio">${pod.map((x,j)=>x?`<div class="${cls[j]}"><span class="pos">${pos[j]}</span><br>${esc(x.u)}<small>${x.p}%</small></div>`:'<div style="visibility:hidden"></div>').join("")}</div>
+   <table class="rk"><thead><tr><th>#</th><th>Usuario</th><th>Aciertos</th><th>Tests</th></tr></thead><tbody>${rank.map((x,i)=>`<tr class="${x.u===name?"me":""}"><td>${i+1}</td><td>${esc(x.u)}</td><td>${x.p}%</td><td>${x.n}</td></tr>`).join("")}</tbody></table>
+   <p class="nota">Ordenado por porcentaje de aciertos; si hay empate, gana quien ha hecho más tests.</p>`:'<p class="nota">El podio no está disponible todavía.</p>'}
+  </section></div>`;$("sback").onclick=home}
+$("openstats").onclick=showStats;
+
+drawWho();drawGrid();drawHist();restore();
+}
+</script>
+</body></html>
