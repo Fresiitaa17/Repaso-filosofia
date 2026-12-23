@@ -199,7 +199,7 @@ button:active{transform:none;border-bottom-width:2px}
 .q,.col,.box,.op,.chip,.r,.mm{border-bottom-width:2px}
 .q .n{background:none;color:var(--pri);padding:0}
 </style>
-<style>.ops{display:flex!important;flex-direction:column;gap:8px}.ops .op{gap:10px}.op .l{display:none!important}.op input{position:static!important;opacity:1!important;pointer-events:auto!important;width:18px;height:18px;flex:none;accent-color:var(--pri)}</style>
+<style>.ops{display:flex!important;flex-direction:column;gap:8px}.ops .op{gap:10px}.op .l{display:none!important}.ops.vfr{flex-direction:row!important}.ops.vfr .op{flex:1;justify-content:center}.op input{position:static!important;opacity:1!important;pointer-events:auto!important;width:18px;height:18px;flex:none;accent-color:var(--pri)}</style>
 <script>
 {
 const SUPABASE_URL="https://pmitqlhuknipnrewjgje.supabase.co";
@@ -709,7 +709,7 @@ function start(id){
   if(!qs.length){$("hist").textContent="No tienes fallos pendientes. ¡Genial!";$("hist").scrollIntoView();return}
   show("quiz");const z=$("quiz");
   z.innerHTML=`<div class="top"><h2>${esc(cur.t)}</h2><span class="nota" id="pn">0 / ${qs.length}</span><div class="prog"><i id="pb"></i></div></div>`
-   +(EX?`<h2 class="exh">Ejercicio 1 · Identifica la escuela <small>(10 puntos)</small></h2>`:"")+qs.map((q,k)=>`<div class="q"><span class="n">${k+1} · ${q.v?"Verdadero o falso":"Elige la correcta"}</span><p>${esc(q.p)}</p><div class="ops">`+(q.wr?`<input class="wri" type="text" name="q${k}" placeholder="Escribe aquí la escuela" autocomplete="off">`:q.o.map((o,j)=>`<label class="op"><input type="radio" name="q${k}" value="${j}"><span class="l" style="background:${q.v?(j?"#ff4d6d":"#1fbf72"):OPC[j%4]}">${q.v?(j?"F":"V"):"ABCD"[j]}</span><span>${esc(o)}</span></label>`).join(""))+`</div></div>`).join("")
+   +(EX?`<h2 class="exh">Ejercicio 1 · Identifica la escuela <small>(10 puntos)</small></h2>`:"")+qs.map((q,k)=>`<div class="q"><span class="n">${k+1} · ${q.v?"Verdadero o falso":"Elige la correcta"}</span><p>${esc(q.p)}</p><div class="ops${q.v?" vfr":""}">`+(q.wr?`<input class="wri" type="text" name="q${k}" placeholder="Escribe aquí la escuela" autocomplete="off">`:q.o.map((o,j)=>`<label class="op"><input type="radio" name="q${k}" value="${j}"><span class="l" style="background:${q.v?(j?"#ff4d6d":"#1fbf72"):OPC[j%4]}">${q.v?(j?"F":"V"):"ABCD"[j]}</span><span>${esc(o)}</span></label>`).join(""))+`</div></div>`).join("")
    +(EX?`<h2 class="exh">Ejercicio 2 · Compara: 2 columnas <small>(12 puntos)</small></h2><p>Estos 10 conceptos son de 2 escuelas distintas. Pulsa <b>A</b> o <b>B</b> en cada uno (5 y 5) y escribe el nombre de la escuela de cada columna.</p>
      <div class="cmp">${[0,1].map(k=>`<div class="col"><b class="h" style="background:${k?"var(--ko)":"var(--pri)"}">Columna ${k?"B":"A"}</b><input type="text" id="exs${k}" placeholder="Escribe el nombre de la escuela" autocomplete="off"><div class="colist" id="excl${k}"><span class="nota">Vacía</span></div></div>`).join("")}</div>
      <div class="chips">${EX.items.map((it,i)=>`<div class="chip" id="exch${i}"><span>${esc(it.c)}</span><span class="b"><button data-xi="${i}" data-k="0" aria-pressed="false">A</button><button data-xi="${i}" data-k="1" aria-pressed="false">B</button></span></div>`).join("")}</div><div id="exmsg"></div>`:"")
